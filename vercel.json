@@ -1,0 +1,39 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "yarn build",
+  "installCommand": "yarn install",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/booking",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/booking/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/index.html",
+      "destination": "/:path+/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.alfareedrentalcar.com"
+        }
+      ],
+      "destination": "https://alfareedrentalcar.com/:path*",
+      "permanent": true
+    }
+  ]
+}

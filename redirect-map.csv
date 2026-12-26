@@ -1,0 +1,16 @@
+source_url,destination_url,status_code,hops,category,implemented_in,notes
+http://alfareedrentalcar.com/,https://alfareedrentalcar.com/,301,1,http_to_https,.htaccess,Single-hop HTTPS enforcement (proxy-safe via X-Forwarded-Proto)
+http://www.alfareedrentalcar.com/,https://alfareedrentalcar.com/,301,1,http_www_to_canonical,.htaccess,Eliminated previous 2-hop chain (http+www -> https+www -> https)
+https://www.alfareedrentalcar.com/,https://alfareedrentalcar.com/,301,1,www_to_non_www,.htaccess / vercel.json,Enforces non-www canonical host
+http://www.alfareedrentalcar.com/{path},https://alfareedrentalcar.com/{path}/,301,1,combined_normalization,.htaccess,Eliminated previous 3-hop chain (http+www+no-slash -> canonical)
+http://alfareedrentalcar.com/{path},https://alfareedrentalcar.com/{path}/,301,1,combined_normalization,.htaccess,Eliminated previous 2-hop chain (http+no-slash -> canonical)
+https://www.alfareedrentalcar.com/{path},https://alfareedrentalcar.com/{path}/,301,1,combined_normalization,.htaccess,Eliminated previous 2-hop chain (www+no-slash -> canonical)
+https://alfareedrentalcar.com/{path},https://alfareedrentalcar.com/{path}/,301,1,trailing_slash,.htaccess / next.config.ts,Enforces trailing slash on directory routes (skips static files/extensions)
+http://www.alfareedrentalcar.com/{file.ext},https://alfareedrentalcar.com/{file.ext},301,1,static_asset_host,.htaccess,Preserves file path without trailing slash (e.g. sitemap.xml robots.txt)
+https://alfareedrentalcar.com/index.html,https://alfareedrentalcar.com/,301,1,duplicate_index,.htaccess / vercel.json,Eliminates duplicate root index.html (uses THE_REQUEST to avoid loops)
+https://alfareedrentalcar.com/{path}/index.html,https://alfareedrentalcar.com/{path}/,301,1,duplicate_index,.htaccess / vercel.json,Eliminates duplicate nested index.html (uses THE_REQUEST to avoid loops)
+https://alfareedrentalcar.com/{path}.html,https://alfareedrentalcar.com/{path}/,301,1,legacy_html,.htaccess,Redirects leftover .html URLs to canonical route (excludes 404.html)
+https://alfareedrentalcar.com/booking,https://alfareedrentalcar.com/contact/,301,1,broken_internal_url,.htaccess / vercel.json,Former broken link in WhyChooseUs.tsx updated directly to /contact/
+https://alfareedrentalcar.com/booking/,https://alfareedrentalcar.com/contact/,301,1,broken_internal_url,.htaccess / vercel.json,Preserves user intent to booking inquiry page (never homepage)
+http://www.alfareedrentalcar.com/booking,https://alfareedrentalcar.com/contact/,301,1,broken_internal_url_chain_fix,.htaccess,Resolves scheme + host + slug in 1 hop
+https://alfareedrentalcar.com/{unknown},404,404,0,not_found,.htaccess (ErrorDocument 404 /404.html),True HTTP 404 with noindex and no canonical pointing to homepage

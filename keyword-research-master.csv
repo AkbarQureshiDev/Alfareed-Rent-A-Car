@@ -1,0 +1,74 @@
+Keyword,Type,Search Intent,Funnel Stage,Est. Monthly Volume (PK),CPC Est. USD,Competition,Real Source,Suggested Target URL,Content Opportunity,Business Value (1-5)
+rent a car Islamabad,Primary,Transactional,Bottom,High 1k-10k,0.10-0.40,High,SERP + multiple competitor pages,/rent-a-car/islamabad/,City landing page with pricing and fleet,5
+car rental Islamabad,Primary,Transactional,Bottom,High 1k-10k,0.10-0.40,High,SERP + haxnrentacar.com,/rent-a-car/islamabad/,Synonym target — same page as above,5
+rent a car Rawalpindi,Primary,Transactional,Bottom,High 1k-5k,0.08-0.30,High,SERP + sherbrotherpakistan.com,/rent-a-car/rawalpindi/,City landing page — head office city,5
+car rental Rawalpindi,Primary,Transactional,Bottom,High 1k-5k,0.08-0.30,High,SERP inference,/rent-a-car/rawalpindi/,Synonym target — same page,5
+rent a car Pakistan,Primary,Transactional/Navigational,Bottom,High 1k-10k,0.08-0.30,High,SERP + realpakistan.com.pk,/,Homepage or hub page,5
+car rental Pakistan,Primary,Transactional,Bottom,High 1k-10k,0.10-0.40,High,SERP,/,Homepage,5
+rent a car Lahore,Primary,Transactional,Bottom,High 1k-10k,0.08-0.30,High,SERP + sherbrotherpakistan.com,/rent-a-car/lahore/,Lahore city landing page,4
+car rental Lahore,Primary,Transactional,Bottom,High 1k-10k,0.08-0.30,High,SERP,/rent-a-car/lahore/,Synonym target,4
+rent a car Karachi,Primary,Transactional,Bottom,Medium 500-5k,0.08-0.30,Medium,SERP + haxnrentacar.com,/rent-a-car/karachi/,Karachi city landing page,4
+rent a car with driver Islamabad,Secondary,Transactional,Bottom,High 1k-5k,0.10-0.40,Medium,SERP + Pakistan market research (haxnrentacar.com / podsot.com / sherbrotherpakistan.com),/rent-a-car/islamabad/,Add a dedicated With-Driver section on the Islamabad city page — H2 heading using exact keyword phrase + FAQPage schema answering: Is a driver included? How does it work? What is the cost?,5
+car rental with driver Pakistan,Secondary,Transactional,Bottom,Medium 500-2k,0.10-0.35,Medium,SERP + Pakistan market research (haxnrentacar.com / podsot.com),/,Add "with driver" as a primary value proposition in homepage hero H1 and services section,5
+car hire Islamabad,Secondary,Transactional,Bottom,Medium 500-2k,0.10-0.35,Medium,SERP — haxnrentacar.com ranks for this exact phrase,/rent-a-car/islamabad/,Add "car hire Islamabad" as an H2 synonym section or alt-text on the Islamabad city page,4
+monthly car rental Islamabad,Secondary,Commercial,Bottom,Medium 200-1k,0.10-0.40,Medium,Live market research — burraqtours.pk confirmed PKR 95k-350k/month,/services/monthly-car-rental/,Monthly service page with verified PKR pricing table (Corolla 95k / Fortuner 180k-250k),5
+monthly car rental Rawalpindi,Secondary,Commercial,Bottom,Low-Medium 100-500,0.08-0.30,Low,Live market research — burraqtours.pk,/services/monthly-car-rental/,Add Rawalpindi geo mention on monthly service page,5
+monthly rent a car Islamabad with driver,Secondary,Commercial,Bottom,Low-Medium 100-500,0.10-0.40,Low,SERP + Pakistan market research (haxnrentacar.com monthly page confirmed live),/services/monthly-car-rental/,Target with dedicated monthly page showing chauffeur-included packages and PKR monthly rates,5
+corporate car rental Islamabad,Secondary,Commercial,Bottom,Low-Medium 100-500,0.15-0.50,Low,SERP inference — multiple competitors rank for this,/services/corporate-car-rental/,Corporate page with account setup CTA and invoicing section,5
+corporate car rental Pakistan,Secondary,Commercial,Bottom,Low-Medium 100-500,0.15-0.50,Low,SERP inference — multiple competitors rank for this,/services/corporate-car-rental/,Add national coverage mention and billing terms to corporate page,5
+wedding car rental Islamabad,Secondary,Transactional,Bottom,Low-Medium 100-500,0.10-0.40,Low,SERP + Pakistan market research (haxnrentacar.com wedding pages confirmed live),/services/wedding-car-rental/,Wedding page with vehicle grid (Mercedes / Audi / Prado) and decoration packages,5
+wedding car rental Rawalpindi,Secondary,Transactional,Bottom,Low-Medium 100-500,0.10-0.40,Low,SERP + Pakistan market research (haxnrentacar.com / taibarentacar.pk),/services/wedding-car-rental/,Add Rawalpindi geo to wedding page title and content,5
+wedding cars Islamabad,Secondary,Transactional,Bottom,Low-Medium 100-500,0.10-0.40,Low,SERP + Pakistan market research (haxnrentacar.com / shadiyana.pk),/services/wedding-car-rental/,Use this exact phrase as an H2 on the wedding service page,5
+SUV rental Islamabad,Secondary,Transactional,Bottom,Low-Medium 100-500,0.10-0.35,Low,SERP,/categories/premium/,SUV category page,4
+Prado rental Islamabad,Secondary,Transactional,Bottom,Low 100-500,0.08-0.30,Low,Live market research — haxnrentacar.com confirmed PKR 7k-12k/day,/cars/toyota-prado/,Prado model page — show PKR 7k-12k/day price + Product schema,5
+Toyota Prado for rent Islamabad,Secondary,Transactional,Bottom,Low 100-500,0.08-0.30,Low,Live market research — haxnrentacar.com dedicated Prado page confirmed,/cars/toyota-prado/,Model page — exact keyword in H1 + Product+Offer schema,5
+Toyota Fortuner rental Islamabad,Secondary,Transactional,Bottom,Low 100-500,0.08-0.30,Low,Live market research — haxnrentacar.com (Fortuner confirmed in fleet),/cars/toyota-fortuner/,Fortuner model page — add PKR pricing and Product schema,5
+Toyota Corolla for rent Islamabad,Secondary,Transactional,Bottom,Medium 200-1k,0.08-0.25,Low,Live market research — haxnrentacar.com confirmed PKR 4.5k-5k/day — highest volume model query,/cars/toyota-corolla/,Corolla model page — add pricing table + Product schema,5
+Land Cruiser V8 rental Islamabad,Secondary,Transactional,Bottom,Low 50-300,0.08-0.30,Low,Live market research — haxnrentacar.com FAQ confirmed PKR 18k-25k/day,/cars/toyota-land-cruiser-v8/,LC V8 model page — add confirmed price + Product schema,4
+Toyota Hiace for rent Islamabad,Secondary,Transactional,Bottom,Low 50-300,0.08-0.25,Low,Live market research — pakistantravelguide.pk confirmed PKR 13k/day,/cars/grand-cabin/,Hiace model page — group travel keyword + pricing,4
+Coaster for rent Islamabad,Secondary,Transactional,Bottom,Low 50-200,0.08-0.25,Low,Live market research — haxnrentacar.com FAQ confirmed PKR 12k-14k/day,/cars/coaster-4c/,Coaster model page — add seating capacity and PKR price,4
+airport pick and drop Islamabad,Commercial,Transactional,Bottom,Medium 200-1k,0.15-0.60,Medium,SERP + airporttransfer.pk,/services/airport-pick-drop/,Airport service page with pricing,5
+airport transfer Islamabad,Commercial,Transactional,Bottom,Medium 200-1k,0.15-0.60,Medium,SERP,/services/airport-pick-drop/,Synonym — same target URL,5
+meet and greet Islamabad airport,Commercial,Transactional,Bottom,Low 50-200,0.10-0.40,Low,aaa.com + SERP,/services/airport-pick-drop/,Add meet-and-greet section to airport page,5
+chauffeur service Islamabad,Commercial,Transactional,Bottom,Low 100-500,0.10-0.40,Low,SERP,/,Homepage hero + services index,4
+executive car rental Islamabad,Commercial,Transactional,Bottom,Low 50-300,0.10-0.50,Low,SERP inference,/services/executive-car-rental/,Executive service page,4
+luxury car rental Islamabad,Commercial,Transactional,Bottom,Low 50-300,0.10-0.50,Low,SERP + Pakistan market research (haxnrentacar.com — Mercedes PKR 80k/day confirmed),/categories/luxury/,Luxury fleet category page — add PKR price anchor,4
+embassy car rental Islamabad,Commercial,Commercial,Bottom,Low 50-200,0.15-0.60,Very Low,SERP inference,/services/corporate-car-rental/,Add embassy/diplomatic section,5
+rent a car Islamabad airport,Long-tail,Transactional,Bottom,Low-Medium 100-500,0.15-0.60,Low,SERP + Pakistan market research (haxnrentacar.com dedicated airport page confirmed),/rent-a-car/islamabad-airport/,Airport-specific city page — add unique content (meet & greet process / parking / 30-40 min city drive time),5
+rent a car Islamabad to Murree,Long-tail,Transactional,Bottom,Low 50-500,0.08-0.30,Low,pakistantravelguide.pk,/rent-a-car/murree/,Murree city page + outstation section,5
+rent a car Islamabad to Lahore,Long-tail,Transactional,Bottom,Low 50-500,0.08-0.30,Low,podsot.com,/city-services/,Outstation page or Lahore city page,4
+rent a car Islamabad to Naran,Long-tail,Transactional,Bottom,Low 50-300,0.08-0.30,Low,pakistantravelguide.pk,/rent-a-car/naran/,Naran city page + SUV recommendation,4
+rent a car Islamabad to Hunza,Long-tail,Transactional,Bottom,Low 50-300,0.08-0.30,Low,SERP + Pakistan market research (haxnrentacar.com northern areas page confirmed),/rent-a-car/hunza/,Hunza city page — add route info and 4x4 vehicle recommendation,4
+rent a car Murree,Long-tail,Transactional,Bottom,Low 50-500,0.08-0.25,Low,SERP inference,/rent-a-car/murree/,Murree city page — SUV focus,4
+rent a car Hunza,Long-tail,Transactional,Bottom,Low 50-500,0.08-0.25,Low,SERP inference,/rent-a-car/hunza/,Hunza city page,4
+rent a car Naran,Long-tail,Transactional,Bottom,Low 50-300,0.08-0.25,Low,SERP inference,/rent-a-car/naran/,Naran city page,4
+rent a car Skardu,Long-tail,Transactional,Bottom,Low 50-300,0.08-0.25,Low,SERP inference,/rent-a-car/skardu/,Skardu city page,4
+rent a car Bahria Town Islamabad,Long-tail,Transactional,Bottom,Low 50-200,0.08-0.25,Very Low,SERP inference,/rent-a-car/bahria-town/,Neighbourhood page — add unique content,3
+rent a car DHA Islamabad,Long-tail,Transactional,Bottom,Low 50-200,0.08-0.25,Very Low,SERP inference,/rent-a-car/dha-islamabad/,DHA neighbourhood page,3
+rent a car Islamabad international airport,Long-tail,Transactional,Bottom,Low 50-300,0.15-0.60,Low,SERP + Pakistan market research (haxnrentacar.com / discovercars.com rank for this phrase),/rent-a-car/islamabad-airport/,Airport page — unique content required (ISB terminal guide / meeting point / flight tracking),5
+how much does car rental cost in Islamabad,Question,Informational,Middle,Low 50-300,0.05-0.20,Low,Live market research — haxnrentacar.com FAQ + rozefstourism.com (PKR 5k-35k range confirmed),/rent-a-car/islamabad/,Add visible pricing table + FAQPage schema to Islamabad city page,5
+how much does Prado rental cost in Islamabad,Question,Informational,Middle,Low 50-200,0.05-0.20,Low,Live market research — haxnrentacar.com FAQ confirmed PKR 7k-12k/day,/cars/toyota-prado/,Add FAQPage schema to Prado model page with confirmed price range,4
+is fuel included in car rental Pakistan,Question,Informational,Middle,Low 50-200,0.03-0.15,Low,Live market research — haxnrentacar.com FAQ answer confirmed (No — customer pays fuel),/faq/,FAQPage schema on /faq/ — answer already exists on the page,3
+what documents are required to rent a car in Pakistan,Question,Informational,Middle,Low 50-200,0.03-0.15,Low,Live market research — haxnrentacar.com FAQ + realpakistan.com.pk confirmed,/faq/,FAQPage schema on /faq/ — answer already exists,3
+can I rent a car without a driver in Pakistan,Question,Informational,Middle,Low 50-200,0.03-0.15,Low,Live market research — podsot.com + haxnrentacar.com both confirm self-drive is minority option,/blog/self-drive-vs-chauffeur/,Add FAQPage schema to self-drive blog post,3
+can I rent a car with a driver in Islamabad,Question,Transactional,Bottom,Low 50-300,0.05-0.20,Low,Multiple competitor pages,/rent-a-car/islamabad/,Islamabad page with-driver FAQ,5
+is monthly car rental cheaper in Pakistan,Question,Informational,Middle,Low 50-200,0.03-0.15,Low,burraqtours.pk,/services/monthly-car-rental/,Monthly page comparison section,5
+which car is best for Murree in winter,Question,Informational,Middle,Low 50-200,0.03-0.15,Low,pakistantravelguide.pk,/blog/murree-car-rental-tips/,Extend Murree blog post,4
+which car is suitable for northern Pakistan,Question,Informational,Middle,Low 50-200,0.03-0.15,Low,Live market research — haxnrentacar.com northern areas page (Prado / LC / Revo recommended),/blog/northern-areas-suv-guide/,Add FAQPage schema + Prado vs Fortuner comparison to northern areas blog,4
+is a decorated wedding car available for rent in Pakistan,Question,Transactional,Bottom,Low 50-200,0.05-0.20,Low,Live market research — haxnrentacar.com FAQ confirmed (Mercedes / Audi / Range Rover with decoration),/services/wedding-car-rental/,Add FAQPage schema + vehicle list to wedding service page,5
+how far in advance should I book a car rental in Islamabad,Question,Informational,Top,Low 50-100,0.03-0.10,Low,pakistantravelguide.pk,/faq/,FAQ page answer,3
+is there a mileage limit on car rental in Pakistan,Question,Informational,Middle,Low 50-100,0.03-0.10,Low,Live market research — haxnrentacar.com FAQ confirmed (200km/day standard),/faq/,FAQPage schema on /faq/ — answer already exists,3
+do I need M-Tag for motorways in a rental car Pakistan,Question,Informational,Middle,Low 50-100,0.03-0.10,Very Low,realpakistan.com.pk,/faq/,New FAQ — 2025 regulation,3
+can tourists rent a car in Pakistan,Question,Informational,Top,Low 50-200,0.03-0.15,Low,realpakistan.com.pk,/faq/,FAQ page — tourist section,3
+what is the minimum age to rent a car in Pakistan,Question,Informational,Top,Low 50-100,0.03-0.10,Very Low,realpakistan.com.pk,/faq/,FAQ page answer — 21+,3
+rent a car Islamabad self drive,Informational,Informational,Top,Low 50-200,0.05-0.20,Low,podsot.com,/blog/self-drive-vs-chauffeur/,Self-drive blog post — already exists,3
+car rental for northern areas Pakistan,Informational/Transactional,Mixed,Middle,Low 50-300,0.08-0.25,Low,Live market research — haxnrentacar.com dedicated northern areas page confirmed,/blog/northern-areas-suv-guide/,Add FAQPage schema to existing northern areas SUV guide,4
+car rental Islamabad to northern areas,Informational/Transactional,Mixed,Middle,Low 50-300,0.08-0.25,Low,Live market research — haxnrentacar.com dedicated page for this exact route,/rent-a-car/hunza/,Add route-specific intro to Hunza city page + link to northern areas blog,4
+Islamabad weekend drives,Informational,Informational,Top,Low 50-200,0.03-0.10,Very Low,Al Fareed blog,/blog/islamabad-weekend-drive/,Weekend drive blog — already exists,3
+northern areas car guide Pakistan,Informational,Informational,Top,Low 50-200,0.03-0.10,Very Low,Al Fareed blog,/blog/northern-areas-suv-guide/,Northern areas blog — already exists,3
+how to book a car rental in Pakistan for tourists,Informational,Informational,Top,Low 50-200,0.03-0.10,Very Low,realpakistan.com.pk,/faq/,FAQ tourist section,3
+Al Fareed Rental Car,Navigational,Navigational,Bottom,Low branded,N/A,Very Low,Brand name,/,Homepage,5
+Al Fareed Rent a Car Islamabad,Navigational,Navigational,Bottom,Low branded,N/A,Very Low,Brand name,/,Homepage,5
+Al Fareed car rental WhatsApp,Navigational,Navigational,Bottom,Low branded,N/A,Very Low,Brand name,/contact/,Contact page,5
+Al Fareed car rental prices,Navigational,Commercial,Bottom,Low branded,N/A,Very Low,Brand name,/cars/,Fleet/pricing page,5
+alfareedrentalcar.com,Navigational,Navigational,Bottom,Low branded,N/A,Very Low,Brand URL,/,Homepage,5

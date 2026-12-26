@@ -1,0 +1,40 @@
+{
+  "name": "al-fareed-car-rental",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --max-old-space-size=4096 ./node_modules/next/dist/bin/next dev --turbopack",
+    "build": "node --max-old-space-size=4096 ./node_modules/next/dist/bin/next build && node scripts/sanitize-hostinger-paths.js && node scripts/fix-seo-urls.js",
+    "start": "next start",
+    "lint": "eslint .",
+    "seo:validate": "node scripts/validate-sitemaps.js && node scripts/validate-structured-data.js",
+    "seo:check": "npx --yes lighthouse http://localhost:3000 --only-categories=seo,performance,accessibility,best-practices --output=html --output-path=./lighthouse-report.html"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.3.4",
+    "antd": "^6.7.4",
+    "framer-motion": "^11.18.2",
+    "gsap": "^3.13.0",
+    "next": "^16.2.12",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-icons": "^5.7.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.6",
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.175.0",
+    "enhanced-resolve": "5.18.3",
+    "eslint": "^9.28.0",
+    "eslint-config-next": "^16.2.12",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.8.3"
+  },
+  "resolutions": {
+    "enhanced-resolve": "5.18.3"
+  }
+}
