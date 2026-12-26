@@ -18,20 +18,19 @@ import "./globals.css";
 const sora = Sora({
   subsets: ["latin"],
   variable: "--font-sora",
-  weight: ["500", "600", "700"],
+  weight: "variable",
 });
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
-  weight: ["400", "500", "600", "700"],
+  weight: "variable",
 });
 
-const poppins = Poppins({
-  subsets: ["latin"],
-  variable: "--font-poppins",
-  weight: ["400", "500", "600", "700"],
-});
+const poppins400 = Poppins({ subsets: ["latin"], weight: "400", display: "swap", variable: "--font-poppins" });
+const poppins500 = Poppins({ subsets: ["latin"], weight: "500", display: "swap", variable: "--font-poppins" });
+const poppins600 = Poppins({ subsets: ["latin"], weight: "600", display: "swap", variable: "--font-poppins" });
+const poppins700 = Poppins({ subsets: ["latin"], weight: "700", display: "swap", variable: "--font-poppins" });
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -241,7 +240,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
       </head>
-      <body className={`${sora.variable} ${inter.variable} ${poppins.variable}`} suppressHydrationWarning>
+      <body className={`${sora.variable} ${inter.variable} ${poppins400.variable}`} suppressHydrationWarning>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-18444721583"
           strategy="afterInteractive"

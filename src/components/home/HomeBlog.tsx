@@ -1,15 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Poppins } from "next/font/google";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { blogPosts } from "@/data";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 export function HomeBlog() {
   const posts = blogPosts.slice(0, 3);
@@ -19,7 +12,7 @@ export function HomeBlog() {
 
   return (
     <section
-      className={`${poppins.className} bg-white py-14 sm:py-16 lg:py-24`}
+      className={`font-[family-name:var(--font-poppins)] bg-white py-14 sm:py-16 lg:py-24`}
     >
       <Container className="max-w-[1200px]">
         {/* Header Row */}

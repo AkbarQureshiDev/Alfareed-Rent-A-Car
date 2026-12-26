@@ -1,14 +1,7 @@
 import Image from "next/image";
-import { Poppins } from "next/font/google";
 import { FaWhatsapp } from "react-icons/fa";
 import { Reveal } from "@/components/ui/Reveal";
 import { brand } from "@/lib/brand";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 export function HomeCta() {
   const waHref = `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(
@@ -17,7 +10,7 @@ export function HomeCta() {
 
   return (
     <section
-      className={`${poppins.className} overflow-hidden bg-white px-4 pt-6 sm:px-6 lg:px-8`}
+      className={`font-[family-name:var(--font-poppins)] overflow-hidden bg-white px-4 pt-6 sm:px-6 lg:px-8`}
     >
       <div className="relative mx-auto mb-[20px] h-[400px] w-full max-w-[1300px] overflow-hidden rounded-[12px] border border-black/10 shadow-2xl">
         <Image

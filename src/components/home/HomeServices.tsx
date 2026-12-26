@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Poppins } from "next/font/google";
 import { HiArrowUpRight } from "react-icons/hi2";
 import {
   LuBriefcase,
@@ -11,12 +10,6 @@ import {
   LuRepeat,
 } from "react-icons/lu";
 import { Reveal } from "@/components/ui/Reveal";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 const SERVICES = [
   {
@@ -68,7 +61,7 @@ const SERVICES = [
 export function HomeServices() {
   return (
     <section
-      className={`${poppins.className} bg-white py-16 sm:py-20 lg:py-24`}
+      className={`font-[family-name:var(--font-poppins)] bg-white py-16 sm:py-20 lg:py-24`}
     >
       <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
         {/* Left-aligned Editorial Header */}

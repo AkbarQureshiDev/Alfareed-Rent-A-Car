@@ -2,18 +2,11 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Poppins } from "next/font/google";
 import { useEffect, useRef, useState } from "react";
 import { LuArrowRight, LuChevronLeft, LuChevronRight } from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 const CITY_CARDS = [
   {
@@ -103,7 +96,7 @@ export function HomeCoverage() {
 
   return (
     <section
-      className={`${poppins.className} bg-white py-16 sm:py-20 lg:py-24`}
+      className={`font-[family-name:var(--font-poppins)] bg-white py-16 sm:py-20 lg:py-24`}
     >
       <Container className="max-w-[1200px]">
         {/* Header Row + Navigation Arrows */}

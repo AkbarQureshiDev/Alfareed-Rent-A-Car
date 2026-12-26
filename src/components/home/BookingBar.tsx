@@ -1,8 +1,6 @@
 "use client";
 
-import { Poppins } from "next/font/google";
-import { useEffect, useId, useMemo, useRef, useState } from "react";
-import type { IconType } from "react-icons";
+import { useEffect, useId, useMemo, useRef, useState } from "react";import type { IconType } from "react-icons";
 import {
   FiArrowRight,
   FiBriefcase,
@@ -19,13 +17,6 @@ import { carModels, cities } from "@/data";
 import { trackEvent } from "@/lib/analytics";
 import { brand, formatPrice } from "@/lib/brand";
 import { cn } from "@/lib/utils";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-poppins",
-  display: "swap",
-});
 
 const locationOptions = cities.filter(
   (city) => city.type === "primary" || city.type === "tourist" || city.type === "local",
@@ -238,7 +229,7 @@ export function BookingBar({ className, variant = "hero" }: BookingBarProps) {
   return (
     <div
       className={cn(
-        poppins.className,
+        "font-[family-name:var(--font-poppins)]",
         "mx-auto w-full max-w-[1200px] bg-white",
         isHero ? "px-5 py-8 sm:px-8 sm:py-10" : "rounded-2xl p-5 sm:p-7",
         className,

@@ -1,4 +1,3 @@
-import { Poppins } from "next/font/google";
 import {
   LuCarFront,
   LuClipboardList,
@@ -6,12 +5,6 @@ import {
   LuArmchair,
 } from "react-icons/lu";
 import { Reveal } from "@/components/ui/Reveal";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 const steps = [
   {
@@ -43,7 +36,7 @@ const steps = [
 export function HowItWorks() {
   return (
     <section
-      className={`${poppins.className} bg-white py-16 sm:py-20 lg:py-28`}
+      className={`font-[family-name:var(--font-poppins)] bg-white py-16 sm:py-20 lg:py-28`}
     >
       <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
         {/* Left-aligned Header */}

@@ -1,14 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Poppins } from "next/font/google";
 import { Reveal } from "@/components/ui/Reveal";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["600"],
-  display: "swap",
-});
 
 const brands = [
   { name: "Toyota", image: "/brands/toyota-logo.webp" },
@@ -52,7 +45,7 @@ export function BrandStrip() {
         <Reveal>
           <div className="text-center">
             <h2
-              className={`${poppins.className} text-3xl font-semibold tracking-tight text-black sm:text-4xl lg:text-[42px]`}
+              className={`font-[family-name:var(--font-poppins)] text-3xl font-semibold tracking-tight text-black sm:text-4xl lg:text-[42px]`}
             >
               Our premium car brands
             </h2>

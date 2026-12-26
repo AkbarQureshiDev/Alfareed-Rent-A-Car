@@ -2,7 +2,6 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
-import { Poppins } from "next/font/google";
 import {
   LuExternalLink,
   LuPause,
@@ -12,12 +11,6 @@ import {
 } from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 const HIGHLIGHTS = [
   {
@@ -90,7 +83,7 @@ export function HomeTestimonials() {
   return (
     <section
       id="testimonials"
-      className={`${poppins.className} scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24`}
+      className={`font-[family-name:var(--font-poppins)] scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24`}
     >
       <Container className="max-w-[1200px]">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
