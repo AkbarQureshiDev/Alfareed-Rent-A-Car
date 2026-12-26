@@ -60,11 +60,6 @@ export default function HomePage() {
       />
       <HomeHero />
       <BrandStrip />
-      <section aria-label="Quick booking enquiry" className="bg-white py-10 sm:py-14">
-        <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8">
-          <BookingBar variant="hero" />
-        </div>
-      </section>
       <HomeServices />
       <StatsStrip />
       <HomeFleet />
@@ -75,6 +70,11 @@ export default function HomePage() {
       <HomeTestimonials />
       <WhyChooseUs />
       <HomeFaqs />
+      <section aria-label="Quick booking enquiry" className="bg-white py-10 sm:py-14">
+        <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8">
+          <BookingBar variant="hero" />
+        </div>
+      </section>
       <HomeBlog />
       <HomeCta />
     </>
