@@ -5,7 +5,7 @@ const hotelTransfer: ServiceDetail = {
   slug: "hotel-transfer",
   name: "Hotel Transfer",
   metaDescription:
-    "Comfortable hotel transfer services across Pakistan with Al Fareed Rental Car — professional chauffeurs, fixed pricing, and door-to-door luxury.",
+    "Comfortable hotel transfer services in Islamabad & Rawalpindi (F-6, F-7, Blue Area, DHA, Bahria Town, Saddar & ISB Airport) with professional chauffeurs.",
   hero: {
     badge: "Premium Logistics",
     title: "Comfortable Hotel Transfer Services",
@@ -43,27 +43,27 @@ const hotelTransfer: ServiceDetail = {
     ],
   },
   coverage: {
-    title: "National Coverage",
-    description: "Luxury at your doorstep across Pakistan's most prominent cities and retreats.",
+    title: "Islamabad & Rawalpindi Coverage",
+    description: "Doorstep hotel pickups across the twin cities' top commercial, diplomatic, and residential hubs.",
     cities: [
       {
-        name: "Islamabad",
-        tag: "24/7 Availability",
+        name: "F-6, F-7 & Blue Area",
+        tag: "Hotels & Embassies",
         image: "/images/cities/islamabad.webp",
       },
       {
-        name: "Lahore",
-        tag: "15 Hotels Linked",
-        image: "/images/cities/lahore.webp",
+        name: "Rawalpindi & Saddar",
+        tag: "Fast Local Dispatch",
+        image: "/images/cities/rawalpindi.webp",
       },
       {
-        name: "Karachi",
-        tag: "Airport VIP Fast-track",
-        image: "/images/cities/karachi.webp",
+        name: "DHA & Bahria Town",
+        tag: "24/7 Gate Pickup",
+        image: "/services/islamabad.webp",
       },
       {
         name: "Murree",
-        tag: "4x4 Premium Fleet",
+        tag: "Hill Resort Transfers",
         image: "/images/services/service-outstation.webp",
       },
     ],
@@ -541,7 +541,7 @@ const dailyCarRental: ServiceDetail = {
   slug: "daily-car-rental",
   name: "Daily Car Rental",
   metaDescription:
-    "Rent a car for a day with Al Fareed Rental Car — flexible booking, affordable rates, and fast doorstep delivery across Pakistan.",
+    "Rent a car for a day in Islamabad & Rawalpindi with Al Fareed Rental Car — F-6, F-7, F-8, Blue Area, DHA, Bahria Town & Saddar with fast doorstep delivery.",
   hero: {
     badge: "Premium Daily Rental",
     title: "Rent A Car For A Day With",
@@ -744,7 +744,7 @@ const monthlyCarRental: ServiceDetail = {
   slug: "monthly-car-rental",
   name: "Monthly Car Rental",
   metaDescription:
-    "Flexible monthly car rental plans with Al Fareed Rental Car — no maintenance hassles, replacement vehicles, and premium insurance across Pakistan.",
+    "Flexible monthly car rental plans in Islamabad & Rawalpindi (F-sectors, Blue Area, DHA, Bahria Town & Saddar) — maintained fleet, backup car & driver included.",
   hero: {
     badge: "Premium Long-Term Mobility",
     title: "Monthly Car Rental Plans For Your",
@@ -952,7 +952,7 @@ const weeklyCarRental: ServiceDetail = {
   slug: "weekly-car-rental",
   name: "Weekly Car Rental",
   metaDescription:
-    "Flexible weekly car rental plans with Al Fareed Rental Car — save up to 30% vs daily rates, seamless extensions, and premium fleet across Pakistan.",
+    "Flexible weekly car rental plans in Islamabad & Rawalpindi — save vs daily rates across F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & northern trips.",
   hero: {
     badge: "Premium Weekly Plans",
     title: "Flexible Weekly Car Rental",
@@ -1143,7 +1143,7 @@ const weeklyCarRental: ServiceDetail = {
       {
         question: "Do you deliver for weekly rentals?",
         answer:
-          "Yes. Doorstep delivery and pickup are available in Islamabad, Rawalpindi, Lahore, Karachi, and other major hubs.",
+          "Yes. Doorstep delivery and pickup are available across Islamabad & Rawalpindi (F-6, F-7, F-8, Blue Area, G-11, G-13, DHA, Bahria Town, Gulberg Greens, PWD & Saddar), with outstation trips arranged on request.",
       },
     ],
   },
@@ -1185,7 +1185,7 @@ const corporateCarRental: ServiceDetail = {
   slug: "corporate-car-rental",
   name: "Corporate Car Rental",
   metaDescription:
-    "Professional corporate car rental with Al Fareed Rental Car — dedicated account managers, flexible plans, monthly billing, and business-class fleet across Pakistan.",
+    "Corporate car rental in Islamabad & Rawalpindi (Blue Area, F-6, F-7, DHA & Saddar) — dedicated account managers, monthly invoicing & business-class fleet.",
   hero: {
     badge: "Premium Corporate Service",
     title: "Professional Corporate Car Rental",
@@ -1348,7 +1348,7 @@ const corporateCarRental: ServiceDetail = {
       {
         question: "Do you support multi-city fleets?",
         answer:
-          "Yes. We cover Islamabad, Rawalpindi, Lahore, Karachi, and major tourist destinations with coordinated booking.",
+          "Our core fleet operates daily across Islamabad & Rawalpindi (Blue Area, F-6, F-7, F-8, DHA, Bahria Town & Saddar), with coordinated outstation and intercity trips arranged on request.",
       },
       {
         question: "Can employees book themselves?",
@@ -1379,7 +1379,7 @@ const corporateCarRental: ServiceDetail = {
     items: [
       { icon: "directions_car", title: "48 Models", text: "Economy to luxury & group fleet" },
       { icon: "schedule", title: "24/7", text: "Booking & dispatch support" },
-      { icon: "location_on", title: "Nationwide", text: "Serving twin cities & major hubs" },
+      { icon: "location_on", title: "Twin Cities", text: "Islamabad, Rawalpindi & sectors" },
       { icon: "verified", title: "Since 2018", text: "Chauffeur-driven service reliability" },
     ],
   },
@@ -1389,13 +1389,13 @@ const airportPickDrop: ServiceDetail = {
   slug: "airport-pick-drop",
   name: "Airport Pick & Drop",
   metaDescription:
-    "Reliable airport pick and drop across Pakistan with Al Fareed Rental Car — flight monitoring, meet & greet, and professional chauffeurs at ISB, LHE, KHI, and SKT.",
+    "24/7 Islamabad International Airport (ISB) pick & drop with flight tracking & meet-and-greet — direct rides to F-6, F-7, F-8, Blue Area, DHA, Bahria Town & Rawalpindi.",
   hero: {
     badge: "Premium Chauffeur",
-    title: "Reliable Airport Pick & Drop Service Across",
-    accent: "Pakistan",
+    title: "Reliable Airport Pick & Drop in",
+    accent: "Islamabad & Rawalpindi",
     description:
-      "Experience seamless transitions from flight to road. Our executive fleet and professional chauffeurs ensure you reach your hotel or office in absolute comfort and safety.",
+      "Seamless 24/7 arrivals and departures at Islamabad International Airport (ISB) with live flight monitoring, meet-and-greet, and direct rides to F-6, F-7, Blue Area, DHA, Bahria Town & Saddar.",
     image: "/images/services/service-airport.webp",
     primaryCta: { label: "Book Transfer", href: "#book" },
     secondaryCta: { label: "View Fleet", href: "#fleet" },
@@ -1428,13 +1428,13 @@ const airportPickDrop: ServiceDetail = {
     ],
   },
   coverage: {
-    title: "Serving Major Airports In Pakistan",
-    description: "Fixed-route airport transfers with clear pricing from these hubs.",
+    title: "ISB Airport Connections Across Islamabad & Rawalpindi",
+    description: "Fixed-route pickups and drop-offs with live flight tracking from ISB Airport to every twin-city sector.",
     cities: [
-      { name: "Islamabad", tag: "ISB Airport", image: "/images/cities/islamabad.webp" },
-      { name: "Lahore", tag: "LHE Airport", image: "/images/cities/lahore.webp" },
-      { name: "Karachi", tag: "KHI Airport", image: "/images/cities/karachi.webp" },
-      { name: "Sialkot", tag: "SKT Airport", image: "/images/services/service-airport.webp" },
+      { name: "F-6, F-7 & F-8 Islamabad", tag: "~35–45 min from ISB", image: "/images/cities/islamabad.webp" },
+      { name: "Blue Area & G-11 / G-13", tag: "~25–40 min from ISB", image: "/services/islamabad.webp" },
+      { name: "Rawalpindi & Saddar", tag: "~35–55 min from ISB", image: "/images/cities/rawalpindi.webp" },
+      { name: "DHA & Bahria Town", tag: "~45–60 min from ISB", image: "/images/services/service-airport.webp" },
     ],
   },
   fleet: {

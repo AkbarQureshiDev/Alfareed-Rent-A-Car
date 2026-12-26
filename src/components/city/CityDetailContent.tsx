@@ -69,12 +69,15 @@ type CityDetailContentProps = {
 
 function cityBlurb(city: CityPage) {
   if (city.type === "tourist") {
-    return `Affordable, reliable and premium car rental for ${city.name} trips — ideal for tourism, family getaways, and scenic mountain travel.`;
+    return `Affordable, reliable and premium car rental for ${city.name} trips departing from Islamabad & Rawalpindi — ideal for tourism, family getaways, and scenic mountain travel.`;
   }
   if (city.type === "local") {
-    return `Affordable, reliable and premium car rental around ${city.name} for business meetings, airport transfers, and everyday city travel.`;
+    return `Fast chauffeur-driven car rental in ${city.name} (Islamabad & Rawalpindi) — dispatched from our British Homes office for daily travel, business meetings, weddings, and ISB Airport transfers.`;
   }
-  return `Affordable, reliable and premium car rental services in ${city.name} for business, tourism and family travel.`;
+  if (city.slug === "islamabad" || city.slug === "rawalpindi") {
+    return `Trusted chauffeur-driven car rental across ${city.name} and every nearby twin-city sector — economy to luxury fleet from PKR 4,000/day with 24/7 dispatch.`;
+  }
+  return `Chauffeur-driven intercity car rental for ${city.name} departing from our Islamabad & Rawalpindi hub — for business, tourism, and family travel.`;
 }
 
 function airportCopy(city: CityPage) {

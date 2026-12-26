@@ -25,15 +25,16 @@ export function toIsoDate(dateStr: string): string {
 }
 
 export const defaultKeywords = [
-  "rent a car Pakistan",
-  "car rental Islamabad",
-  "car rental Rawalpindi",
+  "rent a car Islamabad",
+  "rent a car Rawalpindi",
+  "car rental F-7 Islamabad",
+  "car rental Blue Area Islamabad",
+  "car with driver Islamabad",
   "Al Fareed Rental Car",
-  "SUV rental Pakistan",
-  "luxury car rental",
-  "airport car rental",
-  "chauffeur car rental",
-  "rent a car with driver",
+  "Islamabad airport pick and drop",
+  "chauffeur car rental twin cities",
+  "car rental DHA Bahria Town Islamabad",
+  "rent a car Saddar Rawalpindi",
 ] as const;
 
 type PageMetaInput = {
@@ -215,7 +216,7 @@ export function serviceJsonLd(opts: {
     description: opts.description,
     url: opts.url,
     provider: { "@id": SCHEMA_IDS.business },
-    areaServed: opts.areaServed ?? "Pakistan",
+    areaServed: opts.areaServed ?? "Islamabad and Rawalpindi",
     serviceType: "Chauffeur-Driven Car Rental",
     ...(opts.image
       ? {

@@ -18,6 +18,7 @@ const FILTERS = [
   })),
 ] as const;
 
+const MOBILE_VISIBLE = 3;
 const MAX_VISIBLE = 6;
 const ROTATE_MS = 6000;
 
@@ -61,7 +62,7 @@ const FLEET_LABELS: Record<string, string> = {
   tourism: "Tourism",
 };
 
-function FleetCard({ car }: { car: CarModel }) {
+function FleetCard({ car, className }: { car: CarModel; className?: string }) {
   const href = `/cars/${car.slug}`;
   const badge = FLEET_LABELS[car.category] ?? "Fleet";
   const waHref = `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(
@@ -69,7 +70,12 @@ function FleetCard({ car }: { car: CarModel }) {
   )}`;
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-[#F7F7F6]/95 text-left shadow-[0_1px_2px_rgba(0,0,0,0.03)] ring-1 ring-black/[0.05] transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_16px_36px_rgba(15,23,42,0.09)]">
+    <article
+      className={cn(
+        "group flex h-full flex-col overflow-hidden rounded-2xl bg-[#F7F7F6]/95 text-left shadow-[0_1px_2px_rgba(0,0,0,0.03)] ring-1 ring-black/[0.05] transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_16px_36px_rgba(15,23,42,0.09)]",
+        className,
+      )}
+    >
       {/* Full uncropped image */}
       <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#F1F2F4] p-3">
         {car.image ? (
@@ -170,7 +176,8 @@ export function HomeFleet() {
   const active = FILTERS[activeIndex]?.id ?? "all";
   const allCars = useMemo(() => carsForFilter(active), [active]);
   const visibleCars = allCars.slice(0, MAX_VISIBLE);
-  const hasMore = allCars.length > MAX_VISIBLE;
+  const hasMoreMobile = allCars.length > MOBILE_VISIBLE;
+  const hasMoreDesktop = allCars.length > MAX_VISIBLE;
 
   useEffect(() => {
     if (paused) return;
@@ -265,10 +272,14 @@ export function HomeFleet() {
           </div>
         </div>
 
-        {/* Grid: max 6 cars */}
+        {/* Grid: max 3 on mobile, max 6 on sm+ */}
         <div className="mt-8 grid grid-cols-1 gap-5 sm:mt-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
-          {visibleCars.map((car) => (
-            <FleetCard key={`${active}-${car.slug}`} car={car} />
+          {visibleCars.map((car, index) => (
+            <FleetCard
+              key={`${active}-${car.slug}`}
+              car={car}
+              className={cn(index >= MOBILE_VISIBLE && "hidden sm:flex")}
+            />
           ))}
         </div>
 
@@ -276,8 +287,14 @@ export function HomeFleet() {
           <p className="mt-10 text-center text-sm text-[#6B7280]">
             No cars in this category right now.
           </p>
-        ) : hasMore ? (
-          <div className="mt-10 flex justify-center">
+        ) : (hasMoreMobile || hasMoreDesktop) ? (
+          <div
+            className={cn(
+              "mt-10 flex justify-center",
+              !hasMoreMobile && "hidden sm:flex",
+              !hasMoreDesktop && "sm:hidden",
+            )}
+          >
             <Link
               href={active === "all" ? "/cars" : `/cars?category=${active}`}
               className="group inline-flex min-w-[200px] items-center justify-center gap-2 rounded-full border border-[#141517] px-8 py-3 text-sm font-semibold text-[#141517] transition-all duration-200 hover:bg-[#141517] hover:!text-white"

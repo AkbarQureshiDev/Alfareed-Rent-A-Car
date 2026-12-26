@@ -12,50 +12,74 @@ const CITY_CARDS = [
   {
     slug: "islamabad",
     name: "Islamabad",
-    tag: "The Capital City",
+    tag: "Capital Hub · All Sectors",
     image: "/images/cities/islamabad.webp",
   },
   {
     slug: "rawalpindi",
     name: "Rawalpindi",
-    tag: "Twin City",
+    tag: "Head Office · British Homes",
     image: "/images/cities/rawalpindi.webp",
   },
   {
-    slug: "lahore",
-    name: "Lahore",
-    tag: "City of Heritage",
-    image: "/images/cities/lahore.webp",
+    slug: "f-7-islamabad",
+    name: "F-7 Islamabad",
+    tag: "Jinnah Super & F-7/1–F-7/4",
+    image: "/services/islamabad.webp",
   },
   {
-    slug: "karachi",
-    name: "Karachi",
-    tag: "City of Opportunities",
-    image: "/images/cities/karachi.webp",
+    slug: "f-6-islamabad",
+    name: "F-6 Islamabad",
+    tag: "Super Market & Kohsar",
+    image: "/images/hero-islamabad.webp",
   },
   {
-    slug: "faisalabad",
-    name: "Faisalabad",
-    tag: "City of Industry",
-    image: "/images/cities/faisalabad.webp",
+    slug: "blue-area",
+    name: "Blue Area",
+    tag: "Corporate & Jinnah Avenue",
+    image: "/images/cities/islamabad.webp",
   },
   {
-    slug: "multan",
-    name: "Multan",
-    tag: "City of Saints",
-    image: "/images/cities/multan.webp",
+    slug: "f-8-islamabad",
+    name: "F-8 Islamabad",
+    tag: "Markaz & District Courts",
+    image: "/services/islamabad.webp",
   },
   {
-    slug: "peshawar",
-    name: "Peshawar",
-    tag: "City of Culture",
-    image: "/images/cities/peshawar.webp",
+    slug: "dha-islamabad",
+    name: "DHA Islamabad",
+    tag: "Phases 1–5 & GT Road",
+    image: "/images/hero-islamabad.webp",
   },
   {
-    slug: "abbottabad",
-    name: "Abbottabad",
-    tag: "Gateway to North",
-    image: "/images/cities/abbottabad.webp",
+    slug: "bahria-town",
+    name: "Bahria Town",
+    tag: "Phases 1–8 · Civic Center",
+    image: "/images/cities/rawalpindi.webp",
+  },
+  {
+    slug: "saddar-rawalpindi",
+    name: "Saddar Rawalpindi",
+    tag: "Cantt, Mall Rd & Chaklala",
+    image: "/images/cities/rawalpindi.webp",
+  },
+  {
+    slug: "islamabad-airport",
+    name: "Islamabad Airport",
+    tag: "24/7 ISB Meet & Greet",
+    image: "/images/services/service-airport.webp",
+  },
+  {
+    slug: "gulberg-greens",
+    name: "Gulberg Greens",
+    tag: "Expressway & Farmhouses",
+    image: "/services/islamabad.webp",
+  },
+  {
+    slug: "g-11-islamabad",
+    name: "G-11 Islamabad",
+    tag: "Markaz & Srinagar Hwy",
+    image: "/images/hero-islamabad.webp",
   },
 ] as const;
 
@@ -104,13 +128,18 @@ export function HomeCoverage() {
           <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-xl">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500">
-                Our Coverage
+                Twin-City Focus
               </p>
               <h2 className="mt-3 text-3xl font-semibold leading-[1.1] tracking-tight text-[#111111] sm:text-4xl lg:text-[42px]">
-                Serving Major Cities Across Pakistan
+                Serving Islamabad, Rawalpindi &amp; Key Sectors
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-neutral-600 sm:text-base">
-                Reliable car rental services in all major cities with professional chauffeurs.
+                Fast local dispatch from our Rawalpindi head office across F-6, F-7, F-8, Blue Area,
+                G-11, G-13, B-17, DHA, Bahria Town, Gulberg Greens, PWD, Saddar, and ISB Airport —
+                plus northern tours and intercity trips on request.{" "}
+                <Link href="/city-services" className="font-semibold text-secondary hover:underline">
+                  View all 31 locations →
+                </Link>
               </p>
             </div>
 

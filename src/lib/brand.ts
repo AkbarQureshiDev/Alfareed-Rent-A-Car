@@ -1,7 +1,7 @@
 export const brand = {
   name: "Al Fareed Rental Car",
   shortName: "Al Fareed",
-  tagline: "Premium car rental across Pakistan",
+  tagline: "Chauffeur-driven car rental in Islamabad & Rawalpindi",
   phone: "0333-5786541",
   phoneE164: "+923335786541",
   whatsapp: "923335786541",

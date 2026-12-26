@@ -4,13 +4,18 @@ import { cities } from "@/data";
 import { pageMeta, pageUrl } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Car Rental Cities & Tour Destinations",
+  title: "Islamabad & Rawalpindi Areas, Northern Tours & Routes",
   description:
-    "Rent a car in Islamabad, Rawalpindi, Lahore, Karachi, Murree, Hunza, Skardu, and more cities across Pakistan.",
+    "Car rental across Islamabad & Rawalpindi — F-6, F-7, F-8, Blue Area, G-11, G-13, B-17, DHA, Bahria Town, Gulberg Greens, Saddar & ISB Airport — plus northern tours.",
   path: "/city-services",
   image: "/og/city-services.jpg",
-  imageAlt: "Car rental coverage across 31 cities and northern destinations in Pakistan",
-  keywords: ["city car rental", "rent a car Lahore", "rent a car Karachi"],
+  imageAlt: "Car rental coverage in Islamabad, Rawalpindi, F-7, Blue Area, DHA, Bahria Town & northern areas",
+  keywords: [
+    "rent a car Islamabad sectors",
+    "car rental F-7 Islamabad",
+    "rent a car Rawalpindi Saddar",
+    "car rental Blue Area DHA Bahria Town",
+  ],
 });
 
 export default function CityServicesPage() {

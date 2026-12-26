@@ -4,16 +4,19 @@ import { Section } from "@/components/ui/Section";
 import { cities } from "@/data";
 
 export function LocationsStrip() {
-  const featured = cities.filter((city) => city.type === "primary" || city.type === "tourist").slice(0, 12);
+  const featured = [
+    ...cities.filter((city) => city.slug === "islamabad" || city.slug === "rawalpindi"),
+    ...cities.filter((city) => city.type === "local"),
+  ];
 
   return (
     <Section className="bg-background">
       <div className="mb-8 text-center">
         <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-          Where we operate
+          Islamabad &amp; Rawalpindi Areas We Serve
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-primary/65">
-          City coverage and tourist destinations across Pakistan.
+          Doorstep chauffeur pickups across Islamabad sectors, Rawalpindi neighborhoods, and ISB Airport — plus outstation &amp; northern routes on request.
         </p>
       </div>
       <div className="flex flex-wrap justify-center gap-2">

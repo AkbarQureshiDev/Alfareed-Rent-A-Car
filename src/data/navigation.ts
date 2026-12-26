@@ -36,7 +36,14 @@ const allCarNavItems: NavLink[] = carModels.map((car) => ({
   logo: brandLogo(car.brand),
 }));
 
-const allCityNavItems: NavLink[] = cities.map((city, index) => {
+const prioritisedCities = [
+  ...cities.filter((c) => c.slug === "islamabad" || c.slug === "rawalpindi"),
+  ...cities.filter((c) => c.type === "local"),
+  ...cities.filter((c) => c.type === "tourist"),
+  ...cities.filter((c) => c.type === "primary" && c.slug !== "islamabad" && c.slug !== "rawalpindi"),
+];
+
+const allCityNavItems: NavLink[] = prioritisedCities.map((city, index) => {
   const meta = CITY_TYPE_ICONS[city.type] ?? CITY_TYPE_ICONS.primary;
   return {
     label: city.name,
@@ -97,9 +104,9 @@ export const mainNav: NavItem[] = [
       {
         label: "City Categories",
         items: [
-          { label: "Popular Cities", href: "/city-services#popular", icon: "location_city", iconColor: C },
-          { label: "Tourist Areas", href: "/city-services#tourist", icon: "landscape", iconColor: A },
-          { label: "Islamabad Areas", href: "/city-services#local", icon: "home_work", iconColor: C },
+          { label: "Islamabad & Pindi Areas", href: "/city-services#local", icon: "home_work", iconColor: C },
+          { label: "Twin Cities & Intercity", href: "/city-services#popular", icon: "location_city", iconColor: A },
+          { label: "Tourist Areas", href: "/city-services#tourist", icon: "landscape", iconColor: C },
         ],
       },
       {
@@ -159,10 +166,12 @@ export const footerServiceLinks: NavLink[] = [
 export const footerLocationLinks: NavLink[] = [
   { label: "Islamabad", href: "/rent-a-car/islamabad" },
   { label: "Rawalpindi", href: "/rent-a-car/rawalpindi" },
-  { label: "Lahore", href: "/rent-a-car/lahore" },
-  { label: "Murree", href: "/rent-a-car/murree" },
-  { label: "Hunza", href: "/rent-a-car/hunza" },
-  { label: "Skardu", href: "/rent-a-car/skardu" },
+  { label: "F-7 Islamabad", href: "/rent-a-car/f-7-islamabad" },
+  { label: "Blue Area", href: "/rent-a-car/blue-area" },
+  { label: "DHA Islamabad", href: "/rent-a-car/dha-islamabad" },
+  { label: "Bahria Town", href: "/rent-a-car/bahria-town" },
+  { label: "Saddar Rawalpindi", href: "/rent-a-car/saddar-rawalpindi" },
+  { label: "Islamabad Airport", href: "/rent-a-car/islamabad-airport" },
 ];
 
 export const policyLinks: NavLink[] = [

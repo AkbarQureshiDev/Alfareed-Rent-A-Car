@@ -916,7 +916,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "Which cities do you cover?",
     answer:
-      "We cover Islamabad, Rawalpindi, Lahore, Karachi, and major tourist destinations including Murree, Naran, Hunza, and more.",
+      "We are based in Rawalpindi and primarily serve Islamabad & Rawalpindi — including F-6, F-7, F-8, Blue Area, G-11, G-13, B-17, PWD, DHA, Bahria Town, Gulberg Greens, Saddar, Cantt, Chaklala, and Islamabad International Airport (ISB). Northern tours (Murree, Naran, Hunza, Skardu, Swat) and intercity departures are available on request.",
   },
   {
     question: "How do I confirm a booking?",

@@ -199,7 +199,23 @@ export function getSegmentEntries(segment: SitemapSegment): SitemapUrlEntry[] {
     const citySeoMod = fileLastMod("src/data/city-seo.ts");
     const defaultMod = citiesMod;
     const enrichedMod = citySeoMod > citiesMod ? citySeoMod : citiesMod;
-    const enrichedSlugs = new Set(["islamabad", "rawalpindi", "islamabad-airport"]);
+    const enrichedSlugs = new Set([
+      "islamabad",
+      "rawalpindi",
+      "islamabad-airport",
+      "f-6-islamabad",
+      "f-7-islamabad",
+      "f-8-islamabad",
+      "blue-area",
+      "g-11-islamabad",
+      "g-13-islamabad",
+      "b-17-islamabad",
+      "pwd-islamabad",
+      "dha-islamabad",
+      "bahria-town",
+      "gulberg-greens",
+      "saddar-rawalpindi",
+    ]);
     const isbHeroSlugs = new Set([
       "islamabad",
       "islamabad-airport",

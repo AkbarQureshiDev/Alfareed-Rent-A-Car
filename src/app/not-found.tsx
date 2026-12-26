@@ -28,12 +28,12 @@ const SERVICE_LINKS = [
 const LOCATION_LINKS = [
   { label: "Islamabad", href: "/rent-a-car/islamabad/" },
   { label: "Rawalpindi", href: "/rent-a-car/rawalpindi/" },
+  { label: "F-7 Islamabad", href: "/rent-a-car/f-7-islamabad/" },
+  { label: "Blue Area Islamabad", href: "/rent-a-car/blue-area/" },
+  { label: "DHA Islamabad", href: "/rent-a-car/dha-islamabad/" },
+  { label: "Bahria Town", href: "/rent-a-car/bahria-town/" },
+  { label: "Saddar Rawalpindi", href: "/rent-a-car/saddar-rawalpindi/" },
   { label: "Islamabad Airport (ISB)", href: "/rent-a-car/islamabad-airport/" },
-  { label: "Lahore", href: "/rent-a-car/lahore/" },
-  { label: "Karachi", href: "/rent-a-car/karachi/" },
-  { label: "Murree", href: "/rent-a-car/murree/" },
-  { label: "Hunza", href: "/rent-a-car/hunza/" },
-  { label: "Skardu", href: "/rent-a-car/skardu/" },
 ] as const;
 
 export default function NotFound() {

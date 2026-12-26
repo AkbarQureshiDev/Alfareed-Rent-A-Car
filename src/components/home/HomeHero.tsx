@@ -213,7 +213,7 @@ export function HomeHero() {
               {/* Content Container aligned to max-w-[1200px] */}
               <Container className="relative z-10 mx-auto w-full max-w-[1200px]">
                 <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-                  <div className="max-w-4xl text-white">
+                  <div className="flex max-w-4xl flex-col items-center text-center text-white sm:items-start sm:text-left">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/80 sm:text-xs">
                       {slide.eyebrow}
                     </p>
@@ -232,38 +232,38 @@ export function HomeHero() {
                       {slide.description}
                     </p>
 
-                    <div className="mt-7 flex flex-wrap items-center gap-3">
+                    <div className="mt-7 flex flex-wrap items-center justify-center gap-3 sm:justify-start">
                       {"external" in slide && slide.external ? (
                         <a
                           href={slide.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="group/btn inline-flex items-center gap-2 rounded-[8px] bg-[#FFF000] px-5 py-3 text-sm font-semibold text-black transition hover:bg-[#e6d800]"
+                          className="group/btn inline-flex items-center gap-2 rounded-[8px] bg-[#FFF000] px-5 py-3 text-sm font-bold !text-black transition hover:bg-[#e6d800]"
                         >
-                          <span>{slide.action}</span>
-                          <FiArrowRight className="h-4 w-4 transition-transform duration-200 group-hover/btn:translate-x-0.5" />
+                          <span className="font-bold text-black">{slide.action}</span>
+                          <FiArrowRight className="h-4 w-4 text-black transition-transform duration-200 group-hover/btn:translate-x-0.5" />
                         </a>
                       ) : (
                         <Link
                           href={slide.href}
-                          className="group/btn inline-flex items-center gap-2 rounded-[8px] bg-[#FFF000] px-5 py-3 text-sm font-semibold text-black transition hover:bg-[#e6d800]"
+                          className="group/btn inline-flex items-center gap-2 rounded-[8px] bg-[#FFF000] px-5 py-3 text-sm font-bold !text-black transition hover:bg-[#e6d800]"
                         >
-                          <span>{slide.action}</span>
-                          <FiArrowRight className="h-4 w-4 transition-transform duration-200 group-hover/btn:translate-x-0.5" />
+                          <span className="font-bold text-black">{slide.action}</span>
+                          <FiArrowRight className="h-4 w-4 text-black transition-transform duration-200 group-hover/btn:translate-x-0.5" />
                         </Link>
                       )}
 
                       <Link
                         href={slide.secondaryHref}
-                        className="group/sec inline-flex items-center gap-2 rounded-[8px] border border-white/15 bg-[#121315]/80 px-5 py-3 text-sm font-medium text-white backdrop-blur-sm transition hover:border-white/30 hover:bg-[#1b1c1f]"
+                        className="group/sec inline-flex items-center gap-2 rounded-[8px] border border-white/15 bg-[#121315]/80 px-5 py-3 text-sm font-bold text-white backdrop-blur-sm transition hover:border-white/30 hover:bg-[#1b1c1f]"
                       >
-                        <span>{slide.secondary}</span>
+                        <span className="font-bold">{slide.secondary}</span>
                         <FiArrowRight className="h-4 w-4 text-white/80 transition-transform duration-200 group-hover/sec:translate-x-0.5" />
                       </Link>
                     </div>
 
-                    {/* Stats placed closely beneath buttons */}
-                    <div className="mt-8 flex flex-wrap items-center divide-x divide-white/20">
+                    {/* Stats hidden on mobile, visible on sm+ */}
+                    <div className="mt-8 hidden flex-wrap items-center divide-x divide-white/20 sm:flex">
                       {STATS.map((stat, idx) => (
                         <div
                           key={stat.label}
@@ -283,8 +283,12 @@ export function HomeHero() {
                     </div>
                   </div>
 
-                  {/* Subtle Slide Dots */}
-                  <div className="flex items-center gap-2" role="tablist" aria-label="Choose hero slide">
+                  {/* Slide Dots hidden on mobile, visible on sm+ */}
+                  <div
+                    className="hidden items-center gap-2 sm:flex"
+                    role="tablist"
+                    aria-label="Choose hero slide"
+                  >
                     {SLIDES.map((s, i) => (
                       <button
                         key={s.eyebrow}

@@ -8,13 +8,17 @@ import { cities } from "@/data";
 import { SCHEMA_IDS, pageMeta, pageUrl } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "About Us — Trusted Car Rental Since 2018",
+  title: "About Us — Islamabad & Rawalpindi Car Rental Since 2018",
   description:
-    "Al Fareed Rental Car offers chauffeur-driven rentals across Pakistan since 2018 — economy to luxury vehicles, verified drivers & transparent PKR pricing.",
+    "Al Fareed Rental Car is a Rawalpindi-based chauffeur car rental serving Islamabad & Rawalpindi (F-6, F-7, F-8, Blue Area, DHA, Bahria Town & Saddar) since 2018.",
   path: "/about",
   image: "/og/about.jpg",
-  imageAlt: "About Al Fareed Rental Car — serving Islamabad, Rawalpindi and Pakistan since 2018",
-  keywords: ["about Al Fareed Rental Car", "car rental company Pakistan", "chauffeur service Pakistan"],
+  imageAlt: "About Al Fareed Rental Car — serving Islamabad, Rawalpindi and twin-city sectors since 2018",
+  keywords: [
+    "about Al Fareed Rental Car",
+    "car rental company Rawalpindi",
+    "chauffeur service Islamabad",
+  ],
 });
 
 const TIMELINE = [
@@ -97,7 +101,12 @@ const JOURNEY = [
   { icon: "forum", title: "We Stay in Touch" },
 ] as const;
 
-const featuredCities = cities.filter((c) => c.type === "primary").slice(0, 6);
+const featuredCities = [
+  ...cities.filter((c) => c.slug === "islamabad" || c.slug === "rawalpindi"),
+  ...cities.filter((c) =>
+    ["f-7-islamabad", "blue-area", "dha-islamabad", "bahria-town", "saddar-rawalpindi", "f-6-islamabad", "islamabad-airport"].includes(c.slug),
+  ),
+];
 
 export default function AboutPage() {
   const aboutPageSchema = {
@@ -134,7 +143,9 @@ export default function AboutPage() {
             Trusted Chauffeur Car Rental in Pakistan — <span className="text-accent">Our Story Since 2018</span>
           </h1>
           <p className="mt-4 max-w-xl text-sm text-white/80 sm:text-base">
-            Premium chauffeur-driven car rental across Pakistan — built on safety, punctuality, and a fleet you can count on.
+            Chauffeur-driven car rental headquartered in Rawalpindi and focused on Islamabad &amp;
+            Rawalpindi sectors (F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar &amp; ISB
+            Airport) — built on safety, punctuality, and a fleet you can count on.
           </p>
           <div className="mt-7 flex flex-wrap gap-5 text-sm">
             {[
@@ -315,17 +326,19 @@ export default function AboutPage() {
           <Reveal>
             <div className="mb-8 text-center">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Our Coverage</p>
-              <h2 className="mt-2 font-heading text-3xl font-bold sm:text-4xl">Serving Major Cities Across Pakistan</h2>
+              <h2 className="mt-2 font-heading text-3xl font-bold sm:text-4xl">
+                Focused on Islamabad, Rawalpindi &amp; Key Sectors
+              </h2>
             </div>
           </Reveal>
           <div className="grid items-center gap-8 lg:grid-cols-2">
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-white/5">
               <Image
-                src="/images/about/coverage-map.webp"
-                alt="Al Fareed Rental Car service coverage map across Pakistan"
+                src="/images/islamabad-rawalpindi-map.webp"
+                alt="Al Fareed Rental Car coverage map for Islamabad and Rawalpindi sectors"
                 fill
                 unoptimized
-                className="object-cover"
+                className="object-contain p-4"
                 sizes="50vw"
               />
             </div>

@@ -12,13 +12,12 @@ import { brand } from "@/lib/brand";
 import type { CityPage } from "@/types";
 
 const HERO_IMAGE = "/images/hero-islamabad.webp";
-const MAP_IMAGE = "/images/contact-coverage-map.webp";
 
 const CITY_TYPE_TABS = [
   { id: "all", label: `All Locations (${cities.length})` },
-  { id: "primary", label: "Major Cities" },
-  { id: "tourist", label: "Northern & Tourist" },
   { id: "local", label: "Islamabad & Pindi Areas" },
+  { id: "primary", label: "Twin Cities & Intercity" },
+  { id: "tourist", label: "Northern & Tourist" },
 ] as const;
 
 const POPULAR_ROUTES = [
@@ -165,7 +164,18 @@ export function CityServicesContent() {
     [normalizedQuery, typeFilter],
   );
 
+  const sortedCities = useMemo(
+    () => [
+      ...cities.filter((c) => c.slug === "islamabad" || c.slug === "rawalpindi"),
+      ...cities.filter((c) => c.type === "local"),
+      ...cities.filter((c) => c.type === "tourist"),
+      ...cities.filter((c) => c.type === "primary" && c.slug !== "islamabad" && c.slug !== "rawalpindi"),
+    ],
+    [],
+  );
+
   const primaryCount = cities.filter((c) => c.type === "primary").length;
+  const localCount = cities.filter((c) => c.type === "local").length;
   const touristCount = cities.filter((c) => c.type === "tourist").length;
 
   return (
@@ -192,11 +202,12 @@ export function CityServicesContent() {
             <span className="text-white">Locations &amp; Routes</span>
           </nav>
           <h1 className="font-heading text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
-            Car Rental Locations &amp; Northern Routes Across Pakistan
+            Car Rental Across Islamabad, Rawalpindi &amp; Key Sectors
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-white/85 sm:text-base">
-            Explore all {cities.length} cities, northern destinations, and Islamabad–Rawalpindi
-            sectors we serve, plan your intercity route, and connect straight to WhatsApp booking.
+            Fast local dispatch from Rawalpindi across {localCount} Islamabad &amp; Rawalpindi
+            areas (F-6, F-7, F-8, Blue Area, G-11, G-13, B-17, PWD, DHA, Bahria Town, Gulberg
+            Greens, Saddar &amp; ISB Airport) — plus northern tours &amp; intercity trips.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a
@@ -281,7 +292,7 @@ export function CityServicesContent() {
           </p>
 
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {cities.map((city) => {
+            {sortedCities.map((city) => {
               const visible =
                 (typeFilter === "all" || city.type === typeFilter) &&
                 (!normalizedQuery ||
@@ -410,12 +421,13 @@ export function CityServicesContent() {
 
       <section className="overflow-hidden bg-navy py-16 text-white sm:py-20">
         <Container className="grid items-center gap-10 lg:grid-cols-2">
-          <div className="relative aspect-[16/10] overflow-hidden rounded-3xl shadow-2xl">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-white/5 shadow-2xl">
             <Image
-              src={MAP_IMAGE}
-              alt="Pakistan service coverage map showing Islamabad, Rawalpindi, Lahore, Karachi, and northern routes"
+              src="/images/islamabad-rawalpindi-map.webp"
+              alt="Islamabad and Rawalpindi car rental coverage map covering F-6, F-7, F-8, Blue Area, DHA, Bahria Town and Saddar"
               fill
-              className="object-cover"
+              unoptimized
+              className="object-contain p-4"
               sizes="(max-width: 1024px) 100vw, 50vw"
             />
           </div>
@@ -424,28 +436,30 @@ export function CityServicesContent() {
               Verified Coverage Snapshot
             </span>
             <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
-              Twin-City Head Office, Nationwide Dispatch
+              Based in Rawalpindi, Built for the Twin Cities
             </h2>
             <p className="text-sm text-white/75 sm:text-base">
-              Headquartered at {brand.location.address}, serving Islamabad and Rawalpindi 24/7 with
-              coordinated bookings across major cities and northern tourist routes.
+              Headquartered at {brand.location.address}, focused primarily on Islamabad &amp;
+              Rawalpindi (F-6, F-7, F-8, Blue Area, G-11, G-13, B-17, DHA, Bahria Town, Gulberg
+              Greens, PWD, Saddar &amp; ISB Airport), with northern tours and intercity departures
+              available on request.
             </p>
             <div className="grid grid-cols-2 gap-5 pt-2 sm:grid-cols-4 lg:grid-cols-2">
               <div className="border-l-2 border-accent pl-4">
-                <div className="font-heading text-3xl font-bold">{primaryCount}</div>
-                <div className="text-xs uppercase tracking-wider text-white/60">Major Cities</div>
+                <div className="font-heading text-3xl font-bold">{localCount}</div>
+                <div className="text-xs uppercase tracking-wider text-white/60">Twin-City Areas</div>
               </div>
               <div className="border-l-2 border-accent pl-4">
                 <div className="font-heading text-3xl font-bold">{touristCount}</div>
-                <div className="text-xs uppercase tracking-wider text-white/60">Tourist Destinations</div>
+                <div className="text-xs uppercase tracking-wider text-white/60">Northern Routes</div>
+              </div>
+              <div className="border-l-2 border-accent pl-4">
+                <div className="font-heading text-3xl font-bold">{primaryCount}</div>
+                <div className="text-xs uppercase tracking-wider text-white/60">Cities Connected</div>
               </div>
               <div className="border-l-2 border-accent pl-4">
                 <div className="font-heading text-3xl font-bold">{carModels.length}</div>
                 <div className="text-xs uppercase tracking-wider text-white/60">Verified Models</div>
-              </div>
-              <div className="border-l-2 border-accent pl-4">
-                <div className="font-heading text-3xl font-bold">24/7</div>
-                <div className="text-xs uppercase tracking-wider text-white/60">Booking Support</div>
               </div>
             </div>
           </div>

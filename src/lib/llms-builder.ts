@@ -171,7 +171,7 @@ function contactBlockLines(): string[] {
   return [
     `- Brand Name: ${brand.name}`,
     `- Operating Since: 2018`,
-    `- Service Model: Chauffeur-driven car rental across Pakistan (economy to luxury, SUVs, 4x4s, and group vans/coasters)`,
+    `- Service Model: Chauffeur-driven car rental focused on Islamabad & Rawalpindi (F-6, F-7, F-8, Blue Area, G-11, G-13, B-17, PWD, DHA, Bahria Town, Gulberg Greens, Saddar & ISB Airport), plus northern tours & intercity routes on request`,
     `- Head Office: ${brand.location.label}`,
     `- Street Address: ${brand.location.address}`,
     `- Phone (Call / 24/7 Support): ${brand.phone} (${brand.phoneE164})`,
@@ -206,7 +206,7 @@ export function renderLlmsTxt(): string {
   const lines: string[] = [
     `# ${brand.name}`,
     "",
-    `> ${brand.name} is a chauffeur-driven car rental company operating across Pakistan since 2018, headquartered in Rawalpindi and serving Islamabad, Rawalpindi, Islamabad International Airport (ISB), major Pakistani cities, and northern tourist destinations. Fleet catalog includes ${carModels.length} models across economy sedans, SUVs, 4x4s, luxury cars, and group vans/coasters.`,
+    `> ${brand.name} is a chauffeur-driven car rental company headquartered in Rawalpindi (operating since 2018) and focused primarily on **Islamabad & Rawalpindi** — covering key sectors and neighborhoods including F-6, F-7 (Jinnah Super), F-8, Blue Area, G-11, G-13, B-17, PWD, DHA Islamabad, Bahria Town, Gulberg Greens, Saddar Rawalpindi, Cantt, Chaklala, and Islamabad International Airport (ISB). Northern tours (Murree, Naran, Hunza, Skardu, Swat) and intercity departures are available on request. Fleet catalog includes ${carModels.length} models across economy sedans, SUVs, 4x4s, luxury cars, and group vans/coasters.`,
     "",
     "## Verified Business & Contact Information",
     "",
@@ -238,18 +238,18 @@ export function renderLlmsTxt(): string {
     "",
     "## Service Locations",
     "",
-    "### Major Cities",
+    "### Primary Focus — Islamabad & Rawalpindi Local Areas",
+    ...local.map(
+      (city) => `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)})`,
+    ),
+    "",
+    "### Twin Cities & Intercity Routes",
     ...primary.map(
       (city) => `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)})`,
     ),
     "",
-    "### Northern & Tourist Destinations",
+    "### Northern & Tourist Destinations (From Islamabad & Rawalpindi)",
     ...tourist.map(
-      (city) => `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)})`,
-    ),
-    "",
-    "### Islamabad & Rawalpindi Local Areas",
-    ...local.map(
       (city) => `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)})`,
     ),
     "",
@@ -387,21 +387,21 @@ export function renderLlmsFullTxt(): string {
     "",
     "## 5. Genuine Service Locations",
     "",
-    "### Primary Cities",
-    ...primary.map(
-      (city) => `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)}): Chauffeur-driven car rental in ${city.name}.`,
-    ),
-    "",
-    "### Northern & Tourist Destinations",
-    ...tourist.map(
-      (city) =>
-        `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)}): SUV, sedan, and group van rentals for ${city.name} trips.`,
-    ),
-    "",
-    "### Islamabad & Rawalpindi Local Areas",
+    "### Primary Focus — Islamabad & Rawalpindi Local Areas",
     ...local.map(
       (city) =>
         `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)}): Pickup, drop-off, and chauffeur service covering ${city.name}.`,
+    ),
+    "",
+    "### Twin Cities & Intercity Routes",
+    ...primary.map(
+      (city) => `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)}): Chauffeur-driven car rental serving ${city.name}.`,
+    ),
+    "",
+    "### Northern & Tourist Destinations (From Islamabad & Rawalpindi)",
+    ...tourist.map(
+      (city) =>
+        `- [${city.name}](${pageUrl(`/rent-a-car/${city.slug}`)}): SUV, sedan, and group van rentals for ${city.name} trips.`,
     ),
     "",
     "## 6. Booking Methods & Policies",

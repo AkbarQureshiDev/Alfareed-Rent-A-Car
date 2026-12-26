@@ -11,13 +11,17 @@ import { brand, formatPhoneDisplay } from "@/lib/brand";
 import { SCHEMA_IDS, pageMeta, pageUrl } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Contact & Book a Car in Pakistan",
+  title: "Contact & Book a Car in Islamabad & Rawalpindi",
   description:
-    "Contact Al Fareed Rental Car to book a chauffeur-driven car in Islamabad, Rawalpindi, Lahore, or Karachi. Call, WhatsApp, or send an inquiry — we reply fast.",
+    "Contact Al Fareed Rental Car to book a chauffeur-driven car in Islamabad & Rawalpindi — F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & ISB Airport.",
   path: "/contact",
   image: "/og/contact.jpg",
-  imageAlt: "Contact Al Fareed Rental Car — 24/7 booking on WhatsApp and phone",
-  keywords: ["car rental contact Pakistan", "book rent a car Islamabad", "WhatsApp car rental"],
+  imageAlt: "Contact Al Fareed Rental Car — Rawalpindi Head Office & Islamabad booking",
+  keywords: [
+    "car rental contact Islamabad",
+    "book rent a car Rawalpindi",
+    "WhatsApp car rental F-7 Islamabad",
+  ],
 });
 
 const CONTACT_ROWS = [
@@ -44,7 +48,12 @@ const EXTRA = [
   { icon: "pin_drop", title: "Multiple Location Support" },
 ] as const;
 
-const serviceAreas = cities.filter((c) => c.type === "primary" || c.type === "tourist").slice(0, 8);
+const serviceAreas = [
+  ...cities.filter((c) => c.slug === "islamabad" || c.slug === "rawalpindi"),
+  ...cities.filter((c) =>
+    ["f-7-islamabad", "f-6-islamabad", "f-8-islamabad", "blue-area", "dha-islamabad", "bahria-town", "saddar-rawalpindi", "islamabad-airport"].includes(c.slug),
+  ),
+];
 
 export default function ContactPage() {
   const contactPageSchema = {
@@ -79,7 +88,7 @@ export default function ContactPage() {
           <div className="min-w-0 text-white">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Contact Us</p>
             <h1 className="mt-3 max-w-2xl font-heading text-[1.75rem] font-bold leading-tight sm:text-5xl">
-              Book a Car Rental in <span className="text-secondary">Pakistan</span> — We&apos;re Ready to Help
+              Book a Car in <span className="text-secondary">Islamabad &amp; Rawalpindi</span> — We&apos;re Ready to Help
             </h1>
             <p className="mt-4 max-w-lg text-sm text-white/80 sm:text-base">
               Bookings, quotes, corporate plans, and tour support — our team responds quickly on WhatsApp and phone.
@@ -214,7 +223,7 @@ export default function ContactPage() {
             </span>
           </a>
           <div>
-            <h3 className="font-heading text-lg font-bold text-primary">Other Service Areas</h3>
+            <h3 className="font-heading text-lg font-bold text-primary">Islamabad &amp; Pindi Areas</h3>
             <ul className="mt-4 space-y-2">
               {serviceAreas.map((city) => (
                 <li key={city.slug}>

@@ -8,13 +8,18 @@ import { cities, homeFaqs } from "@/data";
 import { SCHEMA_IDS, pageMeta, pageUrl } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Chauffeur & Airport Car Services",
+  title: "Chauffeur & Airport Car Services in Islamabad & Rawalpindi",
   description:
-    "With-driver car rental services across Pakistan — daily, monthly, tours, corporate, events, and airport transfers.",
+    "With-driver car rental services in Islamabad & Rawalpindi — F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & ISB Airport — daily, monthly, corporate & wedding.",
   path: "/services",
   image: "/og/services.jpg",
-  imageAlt: "Al Fareed Rental Car — Chauffeur, airport transfer, corporate and wedding car services",
-  keywords: ["airport transfer", "corporate car rental", "wedding car rental"],
+  imageAlt: "Al Fareed Rental Car — Chauffeur, airport transfer, corporate and wedding car services in Islamabad & Rawalpindi",
+  keywords: [
+    "chauffeur service Islamabad Rawalpindi",
+    "Islamabad airport transfer",
+    "corporate car rental Blue Area",
+    "wedding car rental Rawalpindi",
+  ],
 });
 
 const HERO_CARDS = [
@@ -69,12 +74,12 @@ const DETAIL_BLOCKS = [
   },
   {
     eyebrow: "Airport Transfers",
-    title: "Meet & Greet at Major Airports",
-    text: "Flight-tracked pickups and doorstep drops for Islamabad, Lahore, Karachi, and other hubs.",
+    title: "Meet & Greet at Islamabad Airport (ISB)",
+    text: "24/7 flight-tracked pickups and doorstep drops connecting ISB Airport to F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & Rawalpindi.",
     href: "/services/airport-pick-drop/",
     cta: "Book Airport Transfer",
     image: "/images/fleet/revo-black.webp",
-    chips: ["Islamabad", "Lahore", "Karachi", "Meet & Greet"],
+    chips: ["ISB Airport", "Islamabad Sectors", "Rawalpindi", "Meet & Greet"],
     reverse: false,
   },
 ] as const;
@@ -95,7 +100,12 @@ const WHY = [
   { icon: "workspace_premium", title: "Premium Fleet", text: "Economy to luxury options in one place." },
 ] as const;
 
-const popularCities = cities.filter((c) => c.type === "primary" || c.type === "tourist").slice(0, 8);
+const popularCities = [
+  ...cities.filter((c) => c.slug === "islamabad" || c.slug === "rawalpindi"),
+  ...cities.filter((c) =>
+    ["f-7-islamabad", "f-6-islamabad", "blue-area", "dha-islamabad", "bahria-town", "saddar-rawalpindi"].includes(c.slug),
+  ),
+];
 
 const SERVICE_SCHEMA_LIST = [
   { name: "Daily Car Rental", slug: "daily-car-rental", desc: "Daily chauffeur-driven car rental in Islamabad and Rawalpindi with professional drivers." },
@@ -145,7 +155,7 @@ export default function ServicesIndexPage() {
           <Container className="relative z-10 flex min-h-[48vh] flex-col justify-end pb-8 pt-16 sm:min-h-[68vh] sm:pb-10 sm:pt-20">
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Our Services</p>
             <h1 className="mt-3 max-w-3xl font-heading text-[1.75rem] font-bold leading-tight text-white sm:text-5xl">
-              With-Driver Car Rental Services Across Pakistan
+              With-Driver Car Rental Services in Islamabad &amp; Rawalpindi
             </h1>
           </Container>
         </div>
@@ -276,7 +286,9 @@ export default function ServicesIndexPage() {
             </div>
             <div>
               <h2 className="font-heading text-2xl font-bold sm:text-3xl">Our Coverage</h2>
-              <p className="mt-2 text-sm text-white/70">Popular cities we serve across Pakistan.</p>
+              <p className="mt-2 text-sm text-white/70">
+                Primary service across Islamabad &amp; Rawalpindi sectors — plus northern tours &amp; intercity routes on request.
+              </p>
               <div className="mt-6 grid grid-cols-1 min-[400px]:grid-cols-2 gap-3 sm:grid-cols-4">
                 {popularCities.map((city) => (
                   <Link
