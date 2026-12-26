@@ -18,11 +18,11 @@ export function StatsStrip() {
   return (
     <section className="border-y border-white/10 bg-black py-9 sm:py-11">
       <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-8">
+        <div className="grid grid-cols-1 gap-y-6 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-5 lg:gap-x-8">
           {STATS.map(({ Icon, value, label }) => (
             <div
               key={label}
-              className="group flex items-center gap-3.5 sm:justify-center lg:justify-start"
+              className="group flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-center sm:gap-3.5 sm:text-left lg:justify-start"
             >
               <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/5 text-neutral-200 transition-all duration-200 group-hover:scale-105 group-hover:border-white group-hover:bg-white group-hover:text-black">
                 <Icon className="h-5 w-5" aria-hidden="true" />

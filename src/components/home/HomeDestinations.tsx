@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Poppins } from "next/font/google";
+import { LuArrowRight, LuArrowUpRight } from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
@@ -78,12 +79,10 @@ export function HomeDestinations() {
               className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-[#111111] px-5 py-3 text-sm font-semibold !text-white transition-all duration-200 hover:bg-neutral-800 active:scale-[0.98]"
             >
               <span>Explore Tours</span>
-              <span
-                className="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-0.5"
+              <LuArrowRight
+                className="h-[18px] w-[18px] transition-transform duration-200 group-hover:translate-x-0.5"
                 aria-hidden="true"
-              >
-                arrow_forward
-              </span>
+              />
             </Link>
           </div>
         </Reveal>
@@ -155,9 +154,7 @@ export function HomeDestinations() {
                       )}
                       aria-hidden="true"
                     >
-                      <span className="material-symbols-outlined text-[18px]">
-                        north_east
-                      </span>
+                      <LuArrowUpRight className="h-[18px] w-[18px]" aria-hidden="true" />
                     </span>
                   </div>
 
@@ -187,7 +184,7 @@ export function HomeDestinations() {
                           <span className="border-b border-white/50 pb-0.5">
                             View {item.name} tours
                           </span>
-                          <span aria-hidden="true">→</span>
+                          <LuArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                         </span>
                       </div>
                     </div>

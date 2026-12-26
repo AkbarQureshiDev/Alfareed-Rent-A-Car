@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import Link from "next/link";
 import { Poppins } from "next/font/google";
+import { LuChevronLeft, LuChevronRight, LuStar } from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { brand } from "@/lib/brand";
@@ -65,15 +66,13 @@ function GoogleMark({ className = "h-5 w-5" }: { className?: string }) {
 
 function Stars({ count }: { count: number }) {
   return (
-    <div className="flex items-center gap-0.5">
+    <div className="flex items-center gap-0.5" aria-label={`${count} out of 5 stars`}>
       {Array.from({ length: 5 }).map((_, index) => (
-        <span
+        <LuStar
           key={index}
-          className="material-symbols-outlined text-[18px] text-accent"
-          style={{ fontVariationSettings: "'FILL' 1" }}
-        >
-          {index < count ? "star" : "star_border"}
-        </span>
+          className={`h-[18px] w-[18px] text-accent ${index < count ? "fill-accent" : "fill-none"}`}
+          aria-hidden="true"
+        />
       ))}
     </div>
   );
@@ -116,9 +115,7 @@ export function HomeReviews() {
                 aria-label="Previous review"
                 className="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-200 bg-white text-primary transition hover:bg-primary hover:text-white hover:border-primary"
               >
-                <span className="material-symbols-outlined text-[20px]">
-                  chevron_left
-                </span>
+                <LuChevronLeft className="h-5 w-5" aria-hidden="true" />
               </button>
               <button
                 type="button"
@@ -126,9 +123,7 @@ export function HomeReviews() {
                 aria-label="Next review"
                 className="flex h-10 w-10 items-center justify-center rounded-lg border border-neutral-200 bg-white text-primary transition hover:bg-primary hover:text-white hover:border-primary"
               >
-                <span className="material-symbols-outlined text-[20px]">
-                  chevron_right
-                </span>
+                <LuChevronRight className="h-5 w-5" aria-hidden="true" />
               </button>
             </div>
           </div>

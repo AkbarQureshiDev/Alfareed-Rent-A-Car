@@ -3,6 +3,13 @@
 import { useRef, useState } from "react";
 import Link from "next/link";
 import { Poppins } from "next/font/google";
+import {
+  LuExternalLink,
+  LuPause,
+  LuPlay,
+  LuVolume2,
+  LuVolumeX,
+} from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -134,9 +141,7 @@ export function HomeTestimonials() {
                   className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold !text-white transition hover:bg-primary/90"
                 >
                   Google Reviews
-                  <span className="material-symbols-outlined text-[16px]">
-                    open_in_new
-                  </span>
+                  <LuExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
                 <Link
                   href="/reviews"
@@ -183,12 +188,10 @@ export function HomeTestimonials() {
                     className="absolute inset-0 flex items-center justify-center bg-black/35 transition hover:bg-black/45"
                   >
                     <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-black shadow-lg transition duration-300 group-hover:scale-110">
-                      <span
-                        className="material-symbols-outlined text-[32px]"
-                        style={{ fontVariationSettings: "'FILL' 1" }}
-                      >
-                        play_arrow
-                      </span>
+                      <LuPlay
+                        className="ml-0.5 h-8 w-8 fill-black"
+                        aria-hidden="true"
+                      />
                     </span>
                   </button>
                 )}
@@ -201,9 +204,14 @@ export function HomeTestimonials() {
                     aria-label={isPlaying ? "Pause video" : "Play video"}
                     className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-sm transition hover:bg-white/25"
                   >
-                    <span className="material-symbols-outlined text-[18px]">
-                      {isPlaying ? "pause" : "play_arrow"}
-                    </span>
+                    {isPlaying ? (
+                      <LuPause className="h-[18px] w-[18px]" aria-hidden="true" />
+                    ) : (
+                      <LuPlay
+                        className="ml-0.5 h-[18px] w-[18px] fill-white"
+                        aria-hidden="true"
+                      />
+                    )}
                   </button>
 
                   {/* Seekable Progress Bar */}
@@ -229,9 +237,11 @@ export function HomeTestimonials() {
                     aria-label={isMuted ? "Unmute video" : "Mute video"}
                     className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-sm transition hover:bg-white/25"
                   >
-                    <span className="material-symbols-outlined text-[18px]">
-                      {isMuted ? "volume_off" : "volume_up"}
-                    </span>
+                    {isMuted ? (
+                      <LuVolumeX className="h-[18px] w-[18px]" aria-hidden="true" />
+                    ) : (
+                      <LuVolume2 className="h-[18px] w-[18px]" aria-hidden="true" />
+                    )}
                   </button>
                 </div>
               </div>

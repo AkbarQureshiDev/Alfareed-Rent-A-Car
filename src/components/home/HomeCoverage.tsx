@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Poppins } from "next/font/google";
 import { useEffect, useRef, useState } from "react";
+import { LuArrowRight, LuChevronLeft, LuChevronRight } from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
@@ -133,7 +134,7 @@ export function HomeCoverage() {
                     : "cursor-not-allowed border-neutral-100 bg-neutral-50 text-neutral-300",
                 )}
               >
-                <span className="material-symbols-outlined text-[22px]">chevron_left</span>
+                <LuChevronLeft className="h-5 w-5" aria-hidden="true" />
               </button>
               <button
                 type="button"
@@ -147,7 +148,7 @@ export function HomeCoverage() {
                     : "cursor-not-allowed border-neutral-100 bg-neutral-50 text-neutral-300",
                 )}
               >
-                <span className="material-symbols-outlined text-[22px]">chevron_right</span>
+                <LuChevronRight className="h-5 w-5" aria-hidden="true" />
               </button>
             </div>
           </div>
@@ -200,18 +201,6 @@ export function HomeCoverage() {
                     className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-60"
                     aria-hidden="true"
                   />
-
-                  {/* Subtle Brand Badge */}
-                  <span className="absolute left-3 top-3 flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-white/95 shadow-sm backdrop-blur-sm">
-                    <Image
-                      src="/logo.png"
-                      alt="Al Fareed"
-                      width={24}
-                      height={24}
-                      unoptimized
-                      className="h-5 w-5 object-contain"
-                    />
-                  </span>
                 </div>
 
                 {/* Card Footer */}
@@ -227,7 +216,7 @@ export function HomeCoverage() {
                     className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-primary transition-all duration-300 group-hover:translate-x-0.5 group-hover:bg-accent group-hover:text-primary"
                     aria-hidden="true"
                   >
-                    <span className="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    <LuArrowRight className="h-[18px] w-[18px]" aria-hidden="true" />
                   </span>
                 </div>
               </Link>

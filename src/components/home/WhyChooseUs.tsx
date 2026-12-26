@@ -4,6 +4,17 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Poppins } from "next/font/google";
+import {
+  LuArrowRight,
+  LuAward,
+  LuBanknote,
+  LuCarFront,
+  LuClock,
+  LuHeadphones,
+  LuShieldCheck,
+  LuSparkles,
+  LuUsers,
+} from "react-icons/lu";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { cn } from "@/lib/utils";
@@ -14,60 +25,55 @@ const poppins = Poppins({
   display: "swap",
 });
 
+const HERO_IMAGE = "/images/about-hero-v2.webp";
+
 const REASONS = [
   {
     id: "rates",
-    icon: "payments",
+    Icon: LuBanknote,
     title: "Affordable Rates",
     desc: "Transparent pricing with no hidden charges.",
-    image: "/images/about-hero-v2.webp",
   },
   {
     id: "punctual",
-    icon: "schedule",
+    Icon: LuClock,
     title: "On-Time Service",
     desc: "Punctual pickups you can rely on.",
-    image: "/images/tours/naran.webp",
   },
   {
     id: "drivers",
-    icon: "verified_user",
+    Icon: LuShieldCheck,
     title: "Verified Drivers",
     desc: "Trained, background-checked chauffeurs.",
-    image: "/images/tours/hunza.webp",
   },
   {
     id: "clean",
-    icon: "cleaning_services",
+    Icon: LuSparkles,
     title: "Clean Vehicles",
     desc: "Sanitized and inspected before every trip.",
-    image: "/images/about-hero-v2.webp",
   },
   {
     id: "support",
-    icon: "support_agent",
+    Icon: LuHeadphones,
     title: "24/7 Support",
     desc: "Help whenever you need it, day or night.",
-    image: "/images/tours/skardu.webp",
   },
   {
     id: "fleet",
-    icon: "workspace_premium",
+    Icon: LuAward,
     title: "Premium Fleet",
     desc: "From economy to luxury SUVs and sedans.",
-    image: "/images/tours/hunza.webp",
   },
 ] as const;
 
 const STATS = [
-  { icon: "groups", value: "5000+", label: "Happy Customers" },
-  { icon: "directions_car", value: "100+", label: "Vehicles in Fleet" },
-  { icon: "verified_user", value: "99%", label: "On-Time Rate" },
+  { Icon: LuUsers, value: "5000+", label: "Happy Customers" },
+  { Icon: LuCarFront, value: "100+", label: "Vehicles in Fleet" },
+  { Icon: LuShieldCheck, value: "99%", label: "On-Time Rate" },
 ] as const;
 
 export function WhyChooseUs() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const active = REASONS[activeIndex];
 
   return (
     <section
@@ -92,17 +98,15 @@ export function WhyChooseUs() {
 
             {/* Keeps original project font (font-sans / font-heading) */}
             <div className="mt-8 grid grid-cols-3 gap-4 border-t border-neutral-200 pt-6 font-sans">
-              {STATS.map((stat) => (
-                <div key={stat.label} className="flex flex-col gap-1">
+              {STATS.map(({ Icon, value, label }) => (
+                <div key={label} className="flex flex-col gap-1">
                   <div className="flex items-center gap-1.5 text-[#111111]">
-                    <span className="material-symbols-outlined text-[20px]">
-                      {stat.icon}
-                    </span>
+                    <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
                     <span className="font-heading text-xl font-semibold sm:text-2xl">
-                      {stat.value}
+                      {value}
                     </span>
                   </div>
-                  <p className="text-xs text-neutral-500">{stat.label}</p>
+                  <p className="text-xs text-neutral-500">{label}</p>
                 </div>
               ))}
             </div>
@@ -111,9 +115,8 @@ export function WhyChooseUs() {
           <Reveal delay={80} className="lg:col-span-7">
             <div className="group relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-neutral-200">
               <Image
-                key={`${active.id}-${active.image}`}
-                src={active.image}
-                alt={active.title}
+                src={HERO_IMAGE}
+                alt="Al Fareed Car Rental"
                 fill
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 58vw"
@@ -124,10 +127,10 @@ export function WhyChooseUs() {
 
         {/* 6 Interactive Reason Cards (after stats) */}
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {REASONS.map((item, index) => {
+          {REASONS.map(({ id, Icon, title, desc }, index) => {
             const isActive = index === activeIndex;
             return (
-              <Reveal key={item.id} delay={120 + index * 40}>
+              <Reveal key={id} delay={120 + index * 40}>
                 <button
                   type="button"
                   onClick={() => setActiveIndex(index)}
@@ -140,25 +143,17 @@ export function WhyChooseUs() {
                   )}
                 >
                   <div>
-                    <span
-                      className={cn(
-                        "inline-flex h-9 w-9 items-center justify-center rounded-lg transition-colors",
-                        isActive
-                          ? "bg-accent text-primary"
-                          : "bg-neutral-100 text-primary",
-                      )}
-                    >
-                      <span className="material-symbols-outlined text-[20px]">
-                        {item.icon}
-                      </span>
-                    </span>
+                    <Icon
+                      className="h-6 w-6 text-primary"
+                      aria-hidden="true"
+                    />
                     <h3 className="mt-4 text-base font-semibold text-[#111111]">
-                      {item.title}
+                      {title}
                     </h3>
                   </div>
 
                   <p className="mt-3 text-sm leading-relaxed text-neutral-500">
-                    {item.desc}
+                    {desc}
                   </p>
                 </button>
               </Reveal>
@@ -177,7 +172,7 @@ export function WhyChooseUs() {
               className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold !text-white transition hover:bg-primary/90"
             >
               <span>Reserve now</span>
-              <span aria-hidden="true">→</span>
+              <LuArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </Reveal>
