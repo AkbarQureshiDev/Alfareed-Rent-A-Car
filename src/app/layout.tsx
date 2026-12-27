@@ -114,7 +114,9 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
     shortcut: ["/favicon-32.png"],
   },
-  verification: {},
+  verification: {
+    google: "cIcK8_lM5ViCP85BZqIOlyn2Ibsud2vUmNslKJRRijs",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
