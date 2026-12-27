@@ -21,19 +21,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const customMeta: Record<string, { title: string; description: string }> = {
     islamabad: {
-      title: "Rent a Car in Islamabad with Driver",
+      title: "Best Car Rental Services in Islamabad with Driver",
       description:
-        "Rent a car in Islamabad with a driver from PKR 4,000/day. Corolla, Prado, Fortuner, luxury & Hiace fleet across F-sectors, Blue Area, DHA & Bahria Town.",
+        "Comfortable, chauffeur-driven car rental services in Islamabad from PKR 4,000/day. Corolla, Prado, Fortuner, luxury & Hiace across F-sectors, Blue Area, DHA & ISB Airport.",
     },
     rawalpindi: {
-      title: "Rent a Car in Rawalpindi with Driver",
+      title: "Best Car Rental Services in Rawalpindi with Driver",
       description:
-        "Book a car with driver in Rawalpindi from our British Homes head office. Economy to luxury & Hiace from PKR 4,000/day across Saddar, Cantt & Bahria Town.",
+        "Comfortable car rental services with driver in Rawalpindi from our British Homes office. Economy to luxury & Hiace from PKR 4,000/day across Saddar, Cantt & Bahria Town.",
+    },
+    lahore: {
+      title: "Car Rental & Airport Pick and Drop in Lahore",
+      description:
+        "Comfortable car rental and 24/7 airport pick & drop at Allama Iqbal International Airport (LHE), Lahore. Sedans, SUVs, luxury & Hiace with professional drivers.",
     },
     "islamabad-airport": {
-      title: "Islamabad Airport (ISB) Car Rental",
+      title: "Islamabad Airport (ISB) Pick & Drop Car Rental",
       description:
-        "Arriving at Islamabad International Airport (ISB)? Pre-book a car with driver for direct rides to Islamabad, Rawalpindi, Murree, Abbottabad & northern areas.",
+        "24/7 pickup and drop airport service at Islamabad International Airport (ISB) with flight tracking, meet & greet & comfortable rides to Islamabad, Rawalpindi & Murree.",
     },
     "f-7-islamabad": {
       title: "Rent a Car in F-7 Islamabad with Driver",

@@ -8,15 +8,19 @@ import { cities, homeFaqs } from "@/data";
 import { SCHEMA_IDS, pageMeta, pageUrl } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Chauffeur & Airport Car Services in Islamabad & Rawalpindi",
+  title: "Best Car Rental & Airport Services in Islamabad, Rawalpindi & Lahore",
   description:
-    "With-driver car rental services in Islamabad & Rawalpindi — F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & ISB Airport — daily, monthly, corporate & wedding.",
+    "Comfortable car rental services in Rawalpindi & Islamabad plus 24/7 airport pick & drop in Islamabad (ISB) & Lahore (LHE) — daily, monthly, corporate & wedding.",
   path: "/services",
   image: "/og/services.jpg",
-  imageAlt: "Al Fareed Rental Car — Chauffeur, airport transfer, corporate and wedding car services in Islamabad & Rawalpindi",
+  imageAlt: "Al Fareed Rental Car — Best comfortable car rental, chauffeur, and airport pick & drop services in Islamabad, Rawalpindi & Lahore",
   keywords: [
+    "best car rental services in Rawalpindi and Islamabad",
+    "best car rental services",
+    "comfortable car rental services",
+    "best pickup and drop airport services in Islamabad and Lahore",
     "chauffeur service Islamabad Rawalpindi",
-    "Islamabad airport transfer",
+    "Islamabad and Lahore airport transfer",
     "corporate car rental Blue Area",
     "wedding car rental Rawalpindi",
   ],
@@ -74,12 +78,12 @@ const DETAIL_BLOCKS = [
   },
   {
     eyebrow: "Airport Transfers",
-    title: "Meet & Greet at Islamabad Airport (ISB)",
-    text: "24/7 flight-tracked pickups and doorstep drops connecting ISB Airport to F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & Rawalpindi.",
+    title: "Meet & Greet at Islamabad (ISB) & Lahore (LHE) Airports",
+    text: "24/7 flight-tracked pickups and doorstep drops across Islamabad, Rawalpindi & Lahore — connecting ISB & LHE airports to F-6, F-7, F-8, Blue Area, DHA, Bahria Town, Saddar & central Lahore.",
     href: "/services/airport-pick-drop/",
     cta: "Book Airport Transfer",
     image: "/images/fleet/revo-black.webp",
-    chips: ["ISB Airport", "Islamabad Sectors", "Rawalpindi", "Meet & Greet"],
+    chips: ["ISB Airport", "LHE Airport", "Rawalpindi", "Meet & Greet"],
     reverse: false,
   },
 ] as const;

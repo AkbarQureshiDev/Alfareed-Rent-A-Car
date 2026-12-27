@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     template: `%s | ${brand.name}`,
   },
   description:
-    "Chauffeur-driven car rental in Islamabad & Rawalpindi — F-6, F-7, F-8, Blue Area, G-11, DHA, Bahria Town, Saddar & ISB Airport. Economy to luxury fleet from PKR 4,000/day.",
+    "Best comfortable, chauffeur-driven car rental services in Rawalpindi & Islamabad — plus 24/7 airport pick & drop in Islamabad (ISB) & Lahore (LHE). From PKR 4,000/day.",
   applicationName: brand.name,
   authors: [{ name: brand.name }],
   creator: brand.name,
@@ -168,6 +168,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     areaServed: [
       { "@type": "City", name: "Islamabad" },
       { "@type": "City", name: "Rawalpindi" },
+      { "@type": "City", name: "Lahore" },
       { "@type": "Place", name: "F-6 Islamabad" },
       { "@type": "Place", name: "F-7 Islamabad" },
       { "@type": "Place", name: "F-8 Islamabad" },
@@ -181,6 +182,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       { "@type": "Place", name: "PWD Islamabad" },
       { "@type": "Place", name: "Saddar Rawalpindi" },
       { "@type": "Airport", name: "Islamabad International Airport (ISB)" },
+      { "@type": "Airport", name: "Allama Iqbal International Airport (LHE)" },
     ],
     priceRange: "$$",
     currenciesAccepted: "PKR",

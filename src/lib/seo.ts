@@ -25,6 +25,10 @@ export function toIsoDate(dateStr: string): string {
 }
 
 export const defaultKeywords = [
+  "best car rental services in Rawalpindi and Islamabad",
+  "best car rental services",
+  "comfortable car rental services",
+  "best pickup and drop airport services in Islamabad and Lahore",
   "rent a car Islamabad",
   "rent a car Rawalpindi",
   "car rental F-7 Islamabad",
@@ -32,6 +36,7 @@ export const defaultKeywords = [
   "car with driver Islamabad",
   "Al Fareed Rental Car",
   "Islamabad airport pick and drop",
+  "Lahore airport pick and drop",
   "chauffeur car rental twin cities",
   "car rental DHA Bahria Town Islamabad",
   "rent a car Saddar Rawalpindi",

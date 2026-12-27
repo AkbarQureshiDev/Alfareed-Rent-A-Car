@@ -1389,13 +1389,13 @@ const airportPickDrop: ServiceDetail = {
   slug: "airport-pick-drop",
   name: "Airport Pick & Drop",
   metaDescription:
-    "24/7 Islamabad International Airport (ISB) pick & drop with flight tracking & meet-and-greet — direct rides to F-6, F-7, F-8, Blue Area, DHA, Bahria Town & Rawalpindi.",
+    "Best 24/7 airport pick & drop services in Islamabad (ISB) & Lahore (LHE) with live flight tracking & meet-and-greet — comfortable chauffeur-driven rides across Islamabad, Rawalpindi & Lahore.",
   hero: {
     badge: "Premium Chauffeur",
-    title: "Reliable Airport Pick & Drop in",
-    accent: "Islamabad & Rawalpindi",
+    title: "Best Airport Pick & Drop in",
+    accent: "Islamabad & Lahore",
     description:
-      "Seamless 24/7 arrivals and departures at Islamabad International Airport (ISB) with live flight monitoring, meet-and-greet, and direct rides to F-6, F-7, Blue Area, DHA, Bahria Town & Saddar.",
+      "Comfortable 24/7 arrivals and departures at Islamabad International Airport (ISB) and Allama Iqbal International Airport (LHE), Lahore — with live flight monitoring, meet-and-greet, and direct rides to F-6, F-7, Blue Area, DHA, Bahria Town, Saddar & Lahore.",
     image: "/images/services/service-airport.webp",
     primaryCta: { label: "Book Transfer", href: "#book" },
     secondaryCta: { label: "View Fleet", href: "#fleet" },
@@ -1428,13 +1428,13 @@ const airportPickDrop: ServiceDetail = {
     ],
   },
   coverage: {
-    title: "ISB Airport Connections Across Islamabad & Rawalpindi",
-    description: "Fixed-route pickups and drop-offs with live flight tracking from ISB Airport to every twin-city sector.",
+    title: "ISB & LHE Airport Connections Across Islamabad, Rawalpindi & Lahore",
+    description: "Fixed-route pickups and drop-offs with live flight tracking from Islamabad (ISB) and Lahore (LHE) airports.",
     cities: [
       { name: "F-6, F-7 & F-8 Islamabad", tag: "~35–45 min from ISB", image: "/images/cities/islamabad.webp" },
-      { name: "Blue Area & G-11 / G-13", tag: "~25–40 min from ISB", image: "/services/islamabad.webp" },
       { name: "Rawalpindi & Saddar", tag: "~35–55 min from ISB", image: "/images/cities/rawalpindi.webp" },
       { name: "DHA & Bahria Town", tag: "~45–60 min from ISB", image: "/images/services/service-airport.webp" },
+      { name: "Lahore Airport (LHE)", tag: "24/7 City & Intercity", image: "/images/cities/lahore.webp" },
     ],
   },
   fleet: {

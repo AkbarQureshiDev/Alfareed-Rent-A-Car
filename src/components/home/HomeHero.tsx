@@ -29,7 +29,7 @@ const SLIDES = [
       </>
     ),
     description:
-      "48 maintained economy, sedan, SUV, luxury, and group vehicles starting from PKR 4,000/day — with trained drivers and 24/7 WhatsApp booking.",
+      "Comfortable car rental services with 48 maintained economy, sedan, SUV, luxury, and group vehicles starting from PKR 4,000/day — trained drivers and 24/7 WhatsApp booking.",
     image: "/images/hero-home.webp",
     alt: "Al Fareed Rental Car chauffeur-driven sedans and SUVs ready for service in Islamabad and Rawalpindi",
     action: "Book a Car",
@@ -102,7 +102,7 @@ const SLIDES = [
       </>
     ),
     description:
-      "Book a punctual ride between Islamabad International Airport and your home or hotel with professional chauffeurs.",
+      "Book comfortable airport pickup and drop services in Islamabad (ISB) and Lahore (LHE) with flight tracking, meet & greet, and professional chauffeurs.",
     image: "/images/services/service-airport.webp",
     alt: "Airport transfer service",
     action: "Book Transfer",

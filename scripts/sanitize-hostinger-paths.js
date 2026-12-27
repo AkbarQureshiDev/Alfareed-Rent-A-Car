@@ -58,6 +58,11 @@ function patchJsEncoders(filePath) {
 }
 
 function main() {
+  if (process.env.VERCEL) {
+    console.log("Skipping Hostinger $ path sanitization on Vercel (VERCEL env detected).");
+    return;
+  }
+
   if (!fs.existsSync(OUT)) {
     console.error("Missing out/ — run yarn build first");
     process.exit(1);

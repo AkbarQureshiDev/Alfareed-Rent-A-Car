@@ -37,14 +37,16 @@ const SERVICE_META: Record<
   { title: string; description: string; keywords: string[] }
 > = {
   "airport-pick-drop": {
-    title: "Airport Pick & Drop Islamabad (24/7)",
+    title: "Airport Pick & Drop in Islamabad & Lahore (24/7)",
     description:
-      "Airport pick and drop in Islamabad with live flight tracking, meet & greet & 24/7 pickups. Sedans, SUVs & Hiace for ISB, LHE & KHI.",
+      "Best pickup and drop airport services in Islamabad (ISB) & Lahore (LHE) with flight tracking, meet & greet & 24/7 comfortable chauffeur-driven rides.",
     keywords: [
+      "best pickup and drop airport services in Islamabad and Lahore",
       "airport pick and drop Islamabad",
-      "airport transfer Islamabad",
+      "airport pick and drop Lahore",
+      "airport transfer Islamabad and Lahore",
       "meet and greet Islamabad airport",
-      "ISB airport car service",
+      "ISB LHE airport car service",
     ],
   },
   "corporate-car-rental": {
@@ -157,6 +159,7 @@ const SERVICE_RELATED_LINKS: Record<
 > = {
   "airport-pick-drop": [
     { label: "Islamabad Airport (ISB)", href: "/rent-a-car/islamabad-airport/", tag: "Location" },
+    { label: "Rent a Car in Lahore", href: "/rent-a-car/lahore/", tag: "Location" },
     { label: "Hotel Transfer", href: "/services/hotel-transfer/", tag: "Service" },
     { label: "Toyota Corolla", href: "/cars/toyota-corolla/", tag: "Vehicle" },
     { label: "Toyota Fortuner", href: "/cars/toyota-fortuner/", tag: "Vehicle" },
