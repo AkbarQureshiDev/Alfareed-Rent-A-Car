@@ -21,23 +21,27 @@ import { homeFaqs } from "@/data";
 
 export const metadata: Metadata = {
   ...pageMeta({
-    title: "Best Car Rental Services in Rawalpindi & Islamabad | Al Fareed",
+    title: "Car Rental Islamabad & Rawalpindi | Al Fareed Rental Car",
     description:
-      "Comfortable, chauffeur-driven car rental services in Rawalpindi & Islamabad from PKR 4,000/day. 24/7 airport pick & drop in Islamabad (ISB) & Lahore (LHE).",
+      "Book chauffeur-driven cars with Al Fareed Rental Car. Economy, sedan, SUV & luxury fleet in Islamabad & Rawalpindi, airport pick & drop & northern tours.",
     path: "/",
     image: "/og/home.jpg",
-    imageAlt: "Al Fareed Rental Car — Best comfortable car rental & airport pick and drop in Islamabad, Rawalpindi & Lahore",
+    imageAlt: "Al Fareed Rental Car — Chauffeur-driven economy, sedan, SUV & luxury car rental and airport pick & drop in Islamabad & Rawalpindi",
     keywords: [
+      "Al Fareed Rental Car",
+      "chauffeur-driven cars",
+      "economy sedan SUV luxury fleet",
+      "northern destinations car rental",
       "best car rental services in Rawalpindi and Islamabad",
       "best car rental services",
       "comfortable car rental services",
-      "best pickup and drop airport services in Islamabad and Lahore",
+      "best pickup and drop airport services in Islamabad and Rawalpindi",
       "rent a car Islamabad with driver",
       "rent a car Rawalpindi",
       "car rental F-7 Islamabad",
       "car rental Blue Area Islamabad",
       "chauffeur service Islamabad Rawalpindi",
-      "Islamabad and Lahore airport pick and drop",
+      "Islamabad and Rawalpindi airport pick and drop",
     ],
   }),
 };

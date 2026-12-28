@@ -45,7 +45,8 @@ export function AirportTransferForm() {
           className="w-full rounded-xl border border-white/15 bg-white/95 px-3 py-3 text-sm text-primary outline-none"
         >
           <option value="Islamabad Intl (ISB)">Islamabad Intl (ISB)</option>
-          <option value="Lahore Intl (LHE)">Lahore Intl (LHE)</option>
+          <option value="Islamabad City">Islamabad City</option>
+          <option value="Rawalpindi City">Rawalpindi City</option>
           <option value="Karachi Intl (KHI)">Karachi Intl (KHI)</option>
           <option value="Sialkot Intl (SKT)">Sialkot Intl (SKT)</option>
         </select>
@@ -56,7 +57,7 @@ export function AirportTransferForm() {
           name="drop"
           required
           type="text"
-          placeholder="Hotel / address"
+          placeholder="Islamabad / Rawalpindi hotel or address"
           className="w-full rounded-xl border border-white/15 bg-white/95 px-3 py-3 text-sm text-primary outline-none"
         />
       </div>

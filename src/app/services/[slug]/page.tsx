@@ -37,16 +37,16 @@ const SERVICE_META: Record<
   { title: string; description: string; keywords: string[] }
 > = {
   "airport-pick-drop": {
-    title: "Airport Pick & Drop in Islamabad & Lahore (24/7)",
+    title: "Airport Pick & Drop Islamabad & Pindi",
     description:
-      "Best pickup and drop airport services in Islamabad (ISB) & Lahore (LHE) with flight tracking, meet & greet & 24/7 comfortable chauffeur-driven rides.",
+      "Best pickup and drop airport services in Islamabad & Rawalpindi (ISB) with flight tracking, meet & greet & 24/7 comfortable chauffeur-driven rides.",
     keywords: [
-      "best pickup and drop airport services in Islamabad and Lahore",
+      "best pickup and drop airport services in Islamabad and Rawalpindi",
       "airport pick and drop Islamabad",
-      "airport pick and drop Lahore",
-      "airport transfer Islamabad and Lahore",
+      "airport pick and drop Rawalpindi",
+      "airport transfer Islamabad and Rawalpindi",
       "meet and greet Islamabad airport",
-      "ISB LHE airport car service",
+      "ISB airport car service Islamabad Rawalpindi",
     ],
   },
   "corporate-car-rental": {
@@ -159,7 +159,8 @@ const SERVICE_RELATED_LINKS: Record<
 > = {
   "airport-pick-drop": [
     { label: "Islamabad Airport (ISB)", href: "/rent-a-car/islamabad-airport/", tag: "Location" },
-    { label: "Rent a Car in Lahore", href: "/rent-a-car/lahore/", tag: "Location" },
+    { label: "Rent a Car in Islamabad", href: "/rent-a-car/islamabad/", tag: "Location" },
+    { label: "Rent a Car in Rawalpindi", href: "/rent-a-car/rawalpindi/", tag: "Location" },
     { label: "Hotel Transfer", href: "/services/hotel-transfer/", tag: "Service" },
     { label: "Toyota Corolla", href: "/cars/toyota-corolla/", tag: "Vehicle" },
     { label: "Toyota Fortuner", href: "/cars/toyota-fortuner/", tag: "Vehicle" },
@@ -214,7 +215,7 @@ const SERVICE_RELATED_LINKS: Record<
     { label: "Islamabad Airport (ISB)", href: "/rent-a-car/islamabad-airport/", tag: "Location" },
     { label: "Toyota Corolla", href: "/cars/toyota-corolla/", tag: "Vehicle" },
     { label: "Toyota Fortuner", href: "/cars/toyota-fortuner/", tag: "Vehicle" },
-    { label: "Rent a Car in Lahore", href: "/rent-a-car/lahore/", tag: "Location" },
+    { label: "Rent a Car in Rawalpindi", href: "/rent-a-car/rawalpindi/", tag: "Location" },
   ],
 };
 

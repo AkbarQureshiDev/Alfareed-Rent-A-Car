@@ -50,7 +50,7 @@ const SLIDES = [
     description:
       "Move between Islamabad and Rawalpindi with a comfortable car and a professional driver, for airport pickups, meetings, and everyday travel.",
     image: "/images/hero-islamabad.webp",
-    alt: "Islamabad city and surrounding hills",
+    alt: "Islamabad city skyline and Margalla Hills served by Al Fareed Rental Car",
     action: "Book a Car",
     href: "/rent-a-car/islamabad",
     secondary: "Airport Transfers",
@@ -86,7 +86,7 @@ const SLIDES = [
     description:
       "Travel to Murree, Naran, Hunza, and other northern destinations with room for your people and luggage.",
     image: "/images/tours/hunza.webp",
-    alt: "A road leading into Pakistan’s northern mountains",
+    alt: "Scenic road to Hunza and Pakistan northern destinations — Al Fareed Rental Car SUV tours",
     action: "Explore Tours",
     href: "/city-services",
     secondary: "View Our Cars",
@@ -102,9 +102,9 @@ const SLIDES = [
       </>
     ),
     description:
-      "Book comfortable airport pickup and drop services in Islamabad (ISB) and Lahore (LHE) with flight tracking, meet & greet, and professional chauffeurs.",
+      "Book comfortable airport pickup and drop services in Islamabad and Rawalpindi (ISB Airport) with flight tracking, meet & greet, and professional chauffeurs.",
     image: "/images/services/service-airport.webp",
-    alt: "Airport transfer service",
+    alt: "24/7 airport pickup and drop service in Islamabad and Rawalpindi (ISB)",
     action: "Book Transfer",
     href: "/services/airport-pick-drop",
     secondary: "View Our Cars",

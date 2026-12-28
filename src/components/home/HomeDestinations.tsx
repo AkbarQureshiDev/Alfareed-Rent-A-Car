@@ -101,7 +101,7 @@ export function HomeDestinations() {
                   {/* Background Image */}
                   <Image
                     src={item.image}
-                    alt={`${item.name} car rental tours`}
+                    alt={`${item.name} northern destination tour by chauffeur-driven SUV — Al Fareed Rental Car`}
                     fill
                     className={cn(
                       "object-cover object-center transition-transform duration-700 ease-out",

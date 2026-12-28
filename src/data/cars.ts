@@ -926,7 +926,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "Are airport pickups available?",
     answer:
-      "Yes. We provide 24/7 comfortable airport pick & drop services with live flight tracking and meet-and-greet at Islamabad International Airport (ISB) and Allama Iqbal International Airport (LHE), Lahore — plus intercity routes on request.",
+      "Yes. We provide 24/7 comfortable airport pick & drop services with live flight tracking and meet-and-greet at Islamabad International Airport (ISB), serving all sectors of Islamabad and Rawalpindi — plus intercity routes on request.",
   },
   {
     question: "What do I need to book a chauffeured car?",

@@ -87,7 +87,7 @@ function NavIcon({ item }: { item: Pick<NavLink, "icon" | "logo" | "label"> }) {
       /* eslint-disable-next-line @next/next/no-img-element */
       <img
         src={item.logo}
-        alt=""
+        alt={`${item.label} brand logo`}
         width={16}
         height={16}
         loading="lazy"

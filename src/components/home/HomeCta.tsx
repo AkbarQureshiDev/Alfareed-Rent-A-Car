@@ -15,7 +15,7 @@ export function HomeCta() {
       <div className="relative mx-auto mb-[20px] h-[400px] w-full max-w-[1300px] overflow-hidden rounded-[12px] border border-black/10 shadow-2xl">
         <Image
           src="/images/hero-islamabad.webp"
-          alt="Book your Al Fareed car today"
+          alt="Islamabad skyline — book chauffeur-driven car rental with Al Fareed Rental Car"
           fill
           className="object-cover"
           sizes="(max-width: 1340px) 100vw, 1300px"

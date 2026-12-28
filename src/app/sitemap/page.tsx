@@ -46,7 +46,7 @@ const AIRPORT_LINKS = [
   {
     label: "Airport Pick & Drop Service",
     href: "/services/airport-pick-drop/",
-    desc: "24/7 meet & greet with live flight tracking for ISB, LHE & KHI",
+    desc: "24/7 meet & greet with live flight tracking for ISB (Islamabad & Rawalpindi)",
   },
   {
     label: "Islamabad Airport (ISB) Car Rental",
@@ -278,7 +278,7 @@ export default function HtmlSitemapPage() {
                     Airport Transfers
                   </h2>
                   <p className="text-sm text-muted">
-                    24/7 pickups for Islamabad (ISB), Lahore &amp; Karachi airports
+                    24/7 pickups for Islamabad International Airport (ISB) serving Islamabad &amp; Rawalpindi
                   </p>
                 </div>
               </div>

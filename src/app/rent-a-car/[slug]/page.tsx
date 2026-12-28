@@ -31,9 +31,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "Comfortable car rental services with driver in Rawalpindi from our British Homes office. Economy to luxury & Hiace from PKR 4,000/day across Saddar, Cantt & Bahria Town.",
     },
     lahore: {
-      title: "Car Rental & Airport Pick and Drop in Lahore",
+      title: "Rent a Car in Lahore with Driver",
       description:
-        "Comfortable car rental and 24/7 airport pick & drop at Allama Iqbal International Airport (LHE), Lahore. Sedans, SUVs, luxury & Hiace with professional drivers.",
+        "Chauffeur-driven car rental in Lahore for business, weddings & intercity trips. Economy, sedan, SUV & luxury fleet with professional drivers.",
     },
     "islamabad-airport": {
       title: "Islamabad Airport (ISB) Pick & Drop Car Rental",

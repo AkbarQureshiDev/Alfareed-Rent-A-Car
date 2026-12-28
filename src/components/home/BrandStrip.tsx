@@ -22,7 +22,7 @@ function BrandItem({ name, image }: { name: string; image: string }) {
       <span className="relative h-14 w-full sm:h-16 md:h-[72px]">
         <Image
           src={image}
-          alt={`${name} logo`}
+          alt={`${name} chauffeur-driven car rental — Al Fareed Rental Car`}
           fill
           loading="lazy"
           sizes="210px"

@@ -109,7 +109,7 @@ export function WhyChooseUs() {
             <div className="group relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-neutral-200">
               <Image
                 src={HERO_IMAGE}
-                alt="Al Fareed Car Rental"
+                alt="Al Fareed Rental Car economy, sedan, SUV and luxury fleet in Islamabad and Rawalpindi"
                 fill
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 58vw"

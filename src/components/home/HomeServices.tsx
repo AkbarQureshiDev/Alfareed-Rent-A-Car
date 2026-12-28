@@ -45,7 +45,7 @@ const SERVICES = [
   {
     Icon: LuPlaneTakeoff,
     title: "Airport Transfer",
-    text: "Meet-and-greet pickups and drop-offs for Islamabad and major airports.",
+    text: "24/7 meet-and-greet pickup and drop services for Islamabad (ISB) Airport and Rawalpindi.",
     href: "/services/airport-pick-drop",
     image: "/images/services/service-airport.webp",
   },

@@ -42,11 +42,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: brand.name,
+    default: "Al Fareed Rental Car | Islamabad & Rawalpindi Chauffeur",
     template: `%s | ${brand.name}`,
   },
   description:
-    "Best comfortable, chauffeur-driven car rental services in Rawalpindi & Islamabad — plus 24/7 airport pick & drop in Islamabad (ISB) & Lahore (LHE). From PKR 4,000/day.",
+    "Book chauffeur-driven cars with Al Fareed Rental Car. Economy, sedan, SUV & luxury fleet in Islamabad & Rawalpindi, plus 24/7 ISB airport pick & drop.",
   applicationName: brand.name,
   authors: [{ name: brand.name }],
   creator: brand.name,
@@ -168,7 +168,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     areaServed: [
       { "@type": "City", name: "Islamabad" },
       { "@type": "City", name: "Rawalpindi" },
-      { "@type": "City", name: "Lahore" },
       { "@type": "Place", name: "F-6 Islamabad" },
       { "@type": "Place", name: "F-7 Islamabad" },
       { "@type": "Place", name: "F-8 Islamabad" },
@@ -182,7 +181,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       { "@type": "Place", name: "PWD Islamabad" },
       { "@type": "Place", name: "Saddar Rawalpindi" },
       { "@type": "Airport", name: "Islamabad International Airport (ISB)" },
-      { "@type": "Airport", name: "Allama Iqbal International Airport (LHE)" },
     ],
     priceRange: "$$",
     currenciesAccepted: "PKR",
