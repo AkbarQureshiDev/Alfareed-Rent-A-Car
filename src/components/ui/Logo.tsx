@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import logo from "@/lib/logo-transparent.png";
 import { brand } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 
@@ -17,8 +16,10 @@ export function Logo({ className, priority = false }: LogoProps) {
       aria-label={brand.name}
     >
       <Image
-        src={logo}
+        src="/logo.png"
         alt={brand.name}
+        width={160}
+        height={50}
         priority={priority}
         className="h-full w-auto max-w-full object-contain object-left"
         sizes="(max-width: 640px) 100px, (max-width: 1024px) 120px, 130px"

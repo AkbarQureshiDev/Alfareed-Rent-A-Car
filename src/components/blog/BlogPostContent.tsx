@@ -13,7 +13,7 @@ type BlogPostContentProps = {
 type ContextLink = { label: string; href: string; kind: "Service" | "Vehicle" | "Location" | "Category" };
 
 const POST_CONTEXT_LINKS: Record<string, ContextLink[]> = {
-  "self-drive-vs-chauffeur": [
+  "chauffeur-car-rental-islamabad": [
     { label: "Daily Car Rental", href: "/services/daily-car-rental/", kind: "Service" },
     { label: "Monthly Car Rental", href: "/services/monthly-car-rental/", kind: "Service" },
     { label: "Economy Fleet", href: "/categories/economy/", kind: "Category" },

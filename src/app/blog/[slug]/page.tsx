@@ -30,8 +30,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const metaTitle =
       post.title.length <= 42
         ? post.title
-        : post.slug === "self-drive-vs-chauffeur"
-          ? "Self-Drive vs Chauffeur Guide"
+        : post.slug === "chauffeur-car-rental-islamabad"
+          ? "Chauffeur Car Rental Guide Pakistan"
           : post.slug === "rawalpindi-day-trip-guide"
             ? "Rawalpindi Day Trip Rental Guide"
             : post.title;

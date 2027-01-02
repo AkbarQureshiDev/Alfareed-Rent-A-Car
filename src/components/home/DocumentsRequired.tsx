@@ -29,7 +29,7 @@ const CARDS = [
       },
       {
         text: "Valid Driving License",
-        note: "A valid driving license from your home country is required for self-drive rentals.",
+        note: "A valid driving license from your home country may be required for verification purposes.",
       },
       {
         text: "Reference or Verification Details",
