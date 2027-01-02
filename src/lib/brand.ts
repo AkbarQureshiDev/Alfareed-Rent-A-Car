@@ -19,7 +19,7 @@ export const brand = {
     reviewUrl: "https://g.page/r/CRdvJ4tjFcSLEBM/review",
   },
   social: {
-    facebook: "https://www.facebook.com/share/19ndVHtt5T/?mibextid=wwXIfr",
+    facebook: "https://www.facebook.com/share/18sty4jupb/",
     instagram: "https://www.instagram.com/alfareedrentalcar/",
     tiktok: "",
     twitter: "https://x.com/alfareedrental",
